@@ -39,16 +39,9 @@ Every answer is run under QEMU. 5,330 test requests, none of them seen in traini
 | Formal wording | 95.2% | 4.8% | 94.8% | 0.2% | 4.5% | 0.1% |
 | Everyday wording | 68.8% | 31.2% | 60.4% | 11.6% | 18.6% | 1.0% |
 
-The table is computed from the model's saved answers in
-[`results/qwen3-8b-full-ctrlpilot-32k-s1/`](results/qwen3-8b-full-ctrlpilot-32k-s1/):
-
-```bash
-python scripts/minelf/generate_func_dataset.py              # needed by the next two, 5 min
-python scripts/minelf/generate_func2_dataset.py             # 7 min
-python scripts/minelf/generate_ctrl_dataset.py --pilot      # the test requests, 20 s
-python scripts/minelf/outcomes.py --data dataset/processed/ctrl_pilot \
-    --preds results/qwen3-8b-full-ctrlpilot-32k-s1
-```
+The table is computed from the model's saved answers by `scripts/minelf/outcomes.py`. The
+answers themselves are not in the repository; the per-test metrics are, in
+[`results/qwen3-8b-full-ctrlpilot-32k-s1/`](results/qwen3-8b-full-ctrlpilot-32k-s1/).
 
 ### What the columns mean
 
