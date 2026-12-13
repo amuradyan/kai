@@ -1,0 +1,14 @@
+# Python packages for the minimal ELF fine-tuning run (train.py, predict.py).
+# Minimum versions, not pins: setup_gpu.sh keeps whatever working versions are
+# already in ~/kai-venv and records them exactly in requirements-gpu.lock.
+#
+# torch: 2.7 is the first release whose CUDA 12.8+ wheels carry kernels for
+#        Blackwell (B200 = sm_100). Any newer wheel built for CUDA 12.8 or 13.0 will do.
+# Tested locally (inference only): torch 2.10.0+cu128 with transformers 5.2.0
+# and with transformers 5.26.0; safetensors 0.7.0 and 0.8.0.
+torch>=2.7
+transformers>=4.51.0
+safetensors>=0.4.3
+# Not imported by the scripts; installed on the machine by hand, kept for the record.
+accelerate
+huggingface_hub

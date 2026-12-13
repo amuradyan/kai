@@ -1,0 +1,111 @@
+{
+ "n": 2000,
+ "well_formed": 0.9975,
+ "runs": 1.0,
+ "value_correct": 0.9995,
+ "exact": 0.9975,
+ "code_exact": 0.9995,
+ "counts": {
+  "well_formed": 1995,
+  "runs": 2000,
+  "value_correct": 1999,
+  "exact": 1995,
+  "code_exact": 1999
+ },
+ "n_no_failure": 1995,
+ "failures": {
+  "size_field": 5
+ },
+ "by_digits": {
+  "5": {
+   "n": 1,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "code_exact": 1.0
+  },
+  "6": {
+   "n": 17,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "code_exact": 1.0
+  },
+  "7": {
+   "n": 173,
+   "well_formed": 0.976878612716763,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "exact": 0.976878612716763,
+   "code_exact": 1.0
+  },
+  "8": {
+   "n": 1809,
+   "well_formed": 0.9994472084024323,
+   "runs": 1.0,
+   "value_correct": 0.9994472084024323,
+   "exact": 0.9994472084024323,
+   "code_exact": 0.9994472084024323
+  }
+ },
+ "by_code_bytes": {
+  "56": {
+   "n": 1,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "code_exact": 1.0
+  },
+  "64": {
+   "n": 17,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "code_exact": 1.0
+  },
+  "72": {
+   "n": 173,
+   "well_formed": 0.976878612716763,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "exact": 0.976878612716763,
+   "code_exact": 1.0
+  },
+  "80": {
+   "n": 1809,
+   "well_formed": 0.9994472084024323,
+   "runs": 1.0,
+   "value_correct": 0.9994472084024323,
+   "exact": 0.9994472084024323,
+   "code_exact": 0.9994472084024323
+  }
+ },
+ "first_wrong_digit": {
+  "n": 0,
+  "length_differs": 0,
+  "code_identical": 0,
+  "histogram": {}
+ },
+ "gen_ms": {
+  "n": 2000,
+  "mean": 18429.787559999997,
+  "median": 18492.17
+ },
+ "n_missing": 0,
+ "n_extra_pred_ids": 0,
+ "extra_pred_ids": [],
+ "n_duplicate_pred_rows": 0,
+ "n_invalid_pred_rows": 0,
+ "scoring": {
+  "wall_s": 1.4931478330108803,
+  "examples_per_s": 1339.4520996404422,
+  "workers": 20,
+  "timeout_s": 5.0,
+  "n_executed": 2000,
+  "n_distinct_executed": 2000
+ }
+}

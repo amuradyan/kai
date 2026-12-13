@@ -1,0 +1,117 @@
+{
+ "n": 2000,
+ "well_formed": 1.0,
+ "runs": 1.0,
+ "value_correct": 0.6435,
+ "exact": 0.6435,
+ "code_exact": 0.6435,
+ "counts": {
+  "well_formed": 2000,
+  "runs": 2000,
+  "value_correct": 1287,
+  "exact": 1287,
+  "code_exact": 1287
+ },
+ "n_no_failure": 1287,
+ "failures": {
+  "wrong_value": 713
+ },
+ "by_digits": {
+  "5": {
+   "n": 1,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "code_exact": 1.0
+  },
+  "6": {
+   "n": 17,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.8823529411764706,
+   "exact": 0.8823529411764706,
+   "code_exact": 0.8823529411764706
+  },
+  "7": {
+   "n": 173,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.653179190751445,
+   "exact": 0.653179190751445,
+   "code_exact": 0.653179190751445
+  },
+  "8": {
+   "n": 1809,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.6401326699834162,
+   "exact": 0.6401326699834162,
+   "code_exact": 0.6401326699834162
+  }
+ },
+ "by_code_bytes": {
+  "56": {
+   "n": 1,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "code_exact": 1.0
+  },
+  "64": {
+   "n": 17,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.8823529411764706,
+   "exact": 0.8823529411764706,
+   "code_exact": 0.8823529411764706
+  },
+  "72": {
+   "n": 173,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.653179190751445,
+   "exact": 0.653179190751445,
+   "code_exact": 0.653179190751445
+  },
+  "80": {
+   "n": 1809,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.6401326699834162,
+   "exact": 0.6401326699834162,
+   "code_exact": 0.6401326699834162
+  }
+ },
+ "first_wrong_digit": {
+  "n": 713,
+  "length_differs": 713,
+  "code_identical": 0,
+  "histogram": {
+   "92": 3,
+   "96": 272,
+   "108": 4,
+   "112": 326,
+   "128": 108
+  }
+ },
+ "gen_ms": {
+  "n": 2000,
+  "mean": 40781.832635,
+  "median": 42133.77
+ },
+ "n_missing": 0,
+ "n_extra_pred_ids": 0,
+ "extra_pred_ids": [],
+ "n_duplicate_pred_rows": 0,
+ "n_invalid_pred_rows": 0,
+ "scoring": {
+  "wall_s": 0.9613754799938761,
+  "examples_per_s": 2080.352621446867,
+  "workers": 20,
+  "timeout_s": 5.0,
+  "n_executed": 2000,
+  "n_distinct_executed": 2000
+ }
+}

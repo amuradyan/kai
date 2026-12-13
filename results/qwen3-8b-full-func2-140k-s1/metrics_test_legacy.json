@@ -1,0 +1,4818 @@
+{
+ "n": 2000,
+ "well_formed": 0.86,
+ "runs": 0.9995,
+ "value_correct": 0.875,
+ "value_and_layout": 0.875,
+ "exact": 0.8305,
+ "exact_but_size": 0.875,
+ "code_exact": 0.875,
+ "counts": {
+  "well_formed": 1720,
+  "runs": 1999,
+  "value_correct": 1750,
+  "value_and_layout": 1750,
+  "exact": 1661,
+  "exact_but_size": 1750,
+  "code_exact": 1750
+ },
+ "n_no_failure": 1661,
+ "failures": {
+  "size_field": 279,
+  "wrong_value": 59,
+  "no_stop": 1
+ },
+ "by_digits": {
+  "1": {
+   "n": 112,
+   "well_formed": 0.9642857142857143,
+   "runs": 1.0,
+   "value_correct": 0.9910714285714286,
+   "value_and_layout": 0.9910714285714286,
+   "exact": 0.9642857142857143,
+   "exact_but_size": 0.9910714285714286,
+   "code_exact": 0.9910714285714286,
+   "size_ok": 0.9642857142857143,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.9910714285714286,
+   "layout_exact": 0.9910714285714286,
+   "collapsed_to_trained": 0.9910714285714286,
+   "value_and_structure": 0.9910714285714286,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 108,
+    "structure_ok": 112,
+    "blocks_ok": 111,
+    "layout_exact": 111,
+    "collapsed_to_trained": 111,
+    "value_and_structure": 111,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 112
+   }
+  },
+  "2": {
+   "n": 1888,
+   "well_formed": 0.8538135593220338,
+   "runs": 0.9994703389830508,
+   "value_correct": 0.868114406779661,
+   "value_and_layout": 0.868114406779661,
+   "exact": 0.8225635593220338,
+   "exact_but_size": 0.868114406779661,
+   "code_exact": 0.868114406779661,
+   "size_ok": 0.8538135593220338,
+   "structure_ok": 0.996292372881356,
+   "blocks_ok": 0.868114406779661,
+   "layout_exact": 0.868114406779661,
+   "collapsed_to_trained": 0.8967161016949152,
+   "value_and_structure": 0.868114406779661,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 1612,
+    "structure_ok": 1881,
+    "blocks_ok": 1639,
+    "layout_exact": 1639,
+    "collapsed_to_trained": 1693,
+    "value_and_structure": 1639,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 1881
+   }
+  }
+ },
+ "by_code_bytes": {
+  "80": {
+   "n": 21,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 21,
+    "structure_ok": 21,
+    "blocks_ok": 21,
+    "layout_exact": 21,
+    "collapsed_to_trained": 21,
+    "value_and_structure": 21,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 21
+   }
+  },
+  "88": {
+   "n": 16,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 16,
+    "structure_ok": 16,
+    "blocks_ok": 16,
+    "layout_exact": 16,
+    "collapsed_to_trained": 16,
+    "value_and_structure": 16,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 16
+   }
+  },
+  "92": {
+   "n": 15,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 15,
+    "structure_ok": 15,
+    "blocks_ok": 15,
+    "layout_exact": 15,
+    "collapsed_to_trained": 15,
+    "value_and_structure": 15,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 15
+   }
+  },
+  "96": {
+   "n": 16,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 16,
+    "structure_ok": 16,
+    "blocks_ok": 16,
+    "layout_exact": 16,
+    "collapsed_to_trained": 16,
+    "value_and_structure": 16,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 16
+   }
+  },
+  "100": {
+   "n": 23,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 23,
+    "structure_ok": 23,
+    "blocks_ok": 23,
+    "layout_exact": 23,
+    "collapsed_to_trained": 23,
+    "value_and_structure": 23,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 23
+   }
+  },
+  "104": {
+   "n": 22,
+   "well_formed": 0.9090909090909091,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.9090909090909091,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.9090909090909091,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 20,
+    "structure_ok": 22,
+    "blocks_ok": 22,
+    "layout_exact": 22,
+    "collapsed_to_trained": 22,
+    "value_and_structure": 22,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 22
+   }
+  },
+  "108": {
+   "n": 28,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 28,
+    "structure_ok": 28,
+    "blocks_ok": 28,
+    "layout_exact": 28,
+    "collapsed_to_trained": 28,
+    "value_and_structure": 28,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 28
+   }
+  },
+  "112": {
+   "n": 39,
+   "well_formed": 0.8974358974358975,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.8974358974358975,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.8974358974358975,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 35,
+    "structure_ok": 39,
+    "blocks_ok": 39,
+    "layout_exact": 39,
+    "collapsed_to_trained": 39,
+    "value_and_structure": 39,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 39
+   }
+  },
+  "116": {
+   "n": 58,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 58,
+    "structure_ok": 58,
+    "blocks_ok": 58,
+    "layout_exact": 58,
+    "collapsed_to_trained": 58,
+    "value_and_structure": 58,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 58
+   }
+  },
+  "120": {
+   "n": 71,
+   "well_formed": 0.9014084507042254,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.9014084507042254,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.9014084507042254,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 64,
+    "structure_ok": 71,
+    "blocks_ok": 71,
+    "layout_exact": 71,
+    "collapsed_to_trained": 71,
+    "value_and_structure": 71,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 71
+   }
+  },
+  "124": {
+   "n": 58,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 58,
+    "structure_ok": 58,
+    "blocks_ok": 58,
+    "layout_exact": 58,
+    "collapsed_to_trained": 58,
+    "value_and_structure": 58,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 58
+   }
+  },
+  "128": {
+   "n": 83,
+   "well_formed": 0.9036144578313253,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.9036144578313253,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.9036144578313253,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 75,
+    "structure_ok": 83,
+    "blocks_ok": 83,
+    "layout_exact": 83,
+    "collapsed_to_trained": 83,
+    "value_and_structure": 83,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 83
+   }
+  },
+  "132": {
+   "n": 64,
+   "well_formed": 0.984375,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.984375,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.984375,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 63,
+    "structure_ok": 64,
+    "blocks_ok": 64,
+    "layout_exact": 64,
+    "collapsed_to_trained": 64,
+    "value_and_structure": 64,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 64
+   }
+  },
+  "136": {
+   "n": 96,
+   "well_formed": 0.9270833333333334,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.9270833333333334,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.9270833333333334,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 89,
+    "structure_ok": 96,
+    "blocks_ok": 96,
+    "layout_exact": 96,
+    "collapsed_to_trained": 96,
+    "value_and_structure": 96,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 96
+   }
+  },
+  "140": {
+   "n": 89,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 1.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 89,
+    "structure_ok": 89,
+    "blocks_ok": 89,
+    "layout_exact": 89,
+    "collapsed_to_trained": 89,
+    "value_and_structure": 89,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 89
+   }
+  },
+  "144": {
+   "n": 77,
+   "well_formed": 0.961038961038961,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.961038961038961,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.961038961038961,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 74,
+    "structure_ok": 77,
+    "blocks_ok": 77,
+    "layout_exact": 77,
+    "collapsed_to_trained": 77,
+    "value_and_structure": 77,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 77
+   }
+  },
+  "148": {
+   "n": 99,
+   "well_formed": 0.9494949494949495,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.9494949494949495,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.9494949494949495,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 94,
+    "structure_ok": 99,
+    "blocks_ok": 99,
+    "layout_exact": 99,
+    "collapsed_to_trained": 99,
+    "value_and_structure": 99,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 99
+   }
+  },
+  "152": {
+   "n": 93,
+   "well_formed": 0.9354838709677419,
+   "runs": 1.0,
+   "value_correct": 0.967741935483871,
+   "value_and_layout": 0.967741935483871,
+   "exact": 0.9354838709677419,
+   "exact_but_size": 0.967741935483871,
+   "code_exact": 0.967741935483871,
+   "size_ok": 0.9354838709677419,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.967741935483871,
+   "layout_exact": 0.967741935483871,
+   "collapsed_to_trained": 0.978494623655914,
+   "value_and_structure": 0.967741935483871,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 87,
+    "structure_ok": 93,
+    "blocks_ok": 90,
+    "layout_exact": 90,
+    "collapsed_to_trained": 91,
+    "value_and_structure": 90,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 93
+   }
+  },
+  "156": {
+   "n": 107,
+   "well_formed": 0.9345794392523364,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.9345794392523364,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.9345794392523364,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 100,
+    "structure_ok": 107,
+    "blocks_ok": 107,
+    "layout_exact": 107,
+    "collapsed_to_trained": 107,
+    "value_and_structure": 107,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 107
+   }
+  },
+  "160": {
+   "n": 99,
+   "well_formed": 0.9292929292929293,
+   "runs": 1.0,
+   "value_correct": 0.9292929292929293,
+   "value_and_layout": 0.9292929292929293,
+   "exact": 0.9292929292929293,
+   "exact_but_size": 0.9292929292929293,
+   "code_exact": 0.9292929292929293,
+   "size_ok": 0.9292929292929293,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.9292929292929293,
+   "layout_exact": 0.9292929292929293,
+   "collapsed_to_trained": 0.9292929292929293,
+   "value_and_structure": 0.9292929292929293,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 92,
+    "structure_ok": 99,
+    "blocks_ok": 92,
+    "layout_exact": 92,
+    "collapsed_to_trained": 92,
+    "value_and_structure": 92,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 99
+   }
+  },
+  "164": {
+   "n": 80,
+   "well_formed": 0.9,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.9,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.9,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 72,
+    "structure_ok": 80,
+    "blocks_ok": 80,
+    "layout_exact": 80,
+    "collapsed_to_trained": 80,
+    "value_and_structure": 80,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 80
+   }
+  },
+  "168": {
+   "n": 91,
+   "well_formed": 0.9010989010989011,
+   "runs": 1.0,
+   "value_correct": 0.9120879120879121,
+   "value_and_layout": 0.9120879120879121,
+   "exact": 0.9010989010989011,
+   "exact_but_size": 0.9120879120879121,
+   "code_exact": 0.9120879120879121,
+   "size_ok": 0.9010989010989011,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.9120879120879121,
+   "layout_exact": 0.9120879120879121,
+   "collapsed_to_trained": 0.9340659340659341,
+   "value_and_structure": 0.9120879120879121,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 82,
+    "structure_ok": 91,
+    "blocks_ok": 83,
+    "layout_exact": 83,
+    "collapsed_to_trained": 85,
+    "value_and_structure": 83,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 91
+   }
+  },
+  "172": {
+   "n": 72,
+   "well_formed": 0.8611111111111112,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.8611111111111112,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.8611111111111112,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 62,
+    "structure_ok": 72,
+    "blocks_ok": 72,
+    "layout_exact": 72,
+    "collapsed_to_trained": 72,
+    "value_and_structure": 72,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 72
+   }
+  },
+  "176": {
+   "n": 91,
+   "well_formed": 0.8131868131868132,
+   "runs": 1.0,
+   "value_correct": 0.8021978021978022,
+   "value_and_layout": 0.8021978021978022,
+   "exact": 0.7912087912087912,
+   "exact_but_size": 0.8021978021978022,
+   "code_exact": 0.8021978021978022,
+   "size_ok": 0.8131868131868132,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.8021978021978022,
+   "layout_exact": 0.8021978021978022,
+   "collapsed_to_trained": 0.8241758241758241,
+   "value_and_structure": 0.8021978021978022,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 74,
+    "structure_ok": 91,
+    "blocks_ok": 73,
+    "layout_exact": 73,
+    "collapsed_to_trained": 75,
+    "value_and_structure": 73,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 91
+   }
+  },
+  "180": {
+   "n": 63,
+   "well_formed": 0.8253968253968254,
+   "runs": 1.0,
+   "value_correct": 0.9841269841269841,
+   "value_and_layout": 0.9841269841269841,
+   "exact": 0.8095238095238095,
+   "exact_but_size": 0.9841269841269841,
+   "code_exact": 0.9841269841269841,
+   "size_ok": 0.8253968253968254,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.9841269841269841,
+   "layout_exact": 0.9841269841269841,
+   "collapsed_to_trained": 0.9841269841269841,
+   "value_and_structure": 0.9841269841269841,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 52,
+    "structure_ok": 63,
+    "blocks_ok": 62,
+    "layout_exact": 62,
+    "collapsed_to_trained": 62,
+    "value_and_structure": 62,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 63
+   }
+  },
+  "184": {
+   "n": 85,
+   "well_formed": 0.7294117647058823,
+   "runs": 1.0,
+   "value_correct": 0.6941176470588235,
+   "value_and_layout": 0.6941176470588235,
+   "exact": 0.6941176470588235,
+   "exact_but_size": 0.6941176470588235,
+   "code_exact": 0.6941176470588235,
+   "size_ok": 0.7294117647058823,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.6941176470588235,
+   "layout_exact": 0.6941176470588235,
+   "collapsed_to_trained": 0.6941176470588235,
+   "value_and_structure": 0.6941176470588235,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 62,
+    "structure_ok": 85,
+    "blocks_ok": 59,
+    "layout_exact": 59,
+    "collapsed_to_trained": 59,
+    "value_and_structure": 59,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 85
+   }
+  },
+  "188": {
+   "n": 35,
+   "well_formed": 0.8285714285714286,
+   "runs": 1.0,
+   "value_correct": 0.8857142857142857,
+   "value_and_layout": 0.8857142857142857,
+   "exact": 0.7142857142857143,
+   "exact_but_size": 0.8857142857142857,
+   "code_exact": 0.8857142857142857,
+   "size_ok": 0.8285714285714286,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.8857142857142857,
+   "layout_exact": 0.8857142857142857,
+   "collapsed_to_trained": 0.8857142857142857,
+   "value_and_structure": 0.8857142857142857,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 29,
+    "structure_ok": 35,
+    "blocks_ok": 31,
+    "layout_exact": 31,
+    "collapsed_to_trained": 31,
+    "value_and_structure": 31,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 35
+   }
+  },
+  "192": {
+   "n": 78,
+   "well_formed": 0.6538461538461539,
+   "runs": 1.0,
+   "value_correct": 0.5769230769230769,
+   "value_and_layout": 0.5769230769230769,
+   "exact": 0.5769230769230769,
+   "exact_but_size": 0.5769230769230769,
+   "code_exact": 0.5769230769230769,
+   "size_ok": 0.6538461538461539,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.5769230769230769,
+   "layout_exact": 0.5769230769230769,
+   "collapsed_to_trained": 0.6153846153846154,
+   "value_and_structure": 0.5769230769230769,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 51,
+    "structure_ok": 78,
+    "blocks_ok": 45,
+    "layout_exact": 45,
+    "collapsed_to_trained": 48,
+    "value_and_structure": 45,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 78
+   }
+  },
+  "196": {
+   "n": 13,
+   "well_formed": 0.6153846153846154,
+   "runs": 1.0,
+   "value_correct": 0.6923076923076923,
+   "value_and_layout": 0.6923076923076923,
+   "exact": 0.5384615384615384,
+   "exact_but_size": 0.6923076923076923,
+   "code_exact": 0.6923076923076923,
+   "size_ok": 0.6153846153846154,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.6923076923076923,
+   "layout_exact": 0.6923076923076923,
+   "collapsed_to_trained": 0.8461538461538461,
+   "value_and_structure": 0.6923076923076923,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 13,
+    "blocks_ok": 9,
+    "layout_exact": 9,
+    "collapsed_to_trained": 11,
+    "value_and_structure": 9,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 13
+   }
+  },
+  "200": {
+   "n": 56,
+   "well_formed": 0.6607142857142857,
+   "runs": 0.9821428571428571,
+   "value_correct": 0.5535714285714286,
+   "value_and_layout": 0.5535714285714286,
+   "exact": 0.5535714285714286,
+   "exact_but_size": 0.5535714285714286,
+   "code_exact": 0.5535714285714286,
+   "size_ok": 0.6607142857142857,
+   "structure_ok": 0.9642857142857143,
+   "blocks_ok": 0.5535714285714286,
+   "layout_exact": 0.5535714285714286,
+   "collapsed_to_trained": 0.5892857142857143,
+   "value_and_structure": 0.5535714285714286,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 37,
+    "structure_ok": 54,
+    "blocks_ok": 31,
+    "layout_exact": 31,
+    "collapsed_to_trained": 33,
+    "value_and_structure": 31,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 1,
+    "ok": 54
+   }
+  },
+  "204": {
+   "n": 7,
+   "well_formed": 0.42857142857142855,
+   "runs": 1.0,
+   "value_correct": 0.2857142857142857,
+   "value_and_layout": 0.2857142857142857,
+   "exact": 0.14285714285714285,
+   "exact_but_size": 0.2857142857142857,
+   "code_exact": 0.2857142857142857,
+   "size_ok": 0.42857142857142855,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.2857142857142857,
+   "layout_exact": 0.2857142857142857,
+   "collapsed_to_trained": 0.5714285714285714,
+   "value_and_structure": 0.2857142857142857,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 3,
+    "structure_ok": 7,
+    "blocks_ok": 2,
+    "layout_exact": 2,
+    "collapsed_to_trained": 4,
+    "value_and_structure": 2,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 7
+   }
+  },
+  "208": {
+   "n": 40,
+   "well_formed": 0.625,
+   "runs": 1.0,
+   "value_correct": 0.4,
+   "value_and_layout": 0.4,
+   "exact": 0.4,
+   "exact_but_size": 0.4,
+   "code_exact": 0.4,
+   "size_ok": 0.625,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.4,
+   "layout_exact": 0.4,
+   "collapsed_to_trained": 0.575,
+   "value_and_structure": 0.4,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 25,
+    "structure_ok": 40,
+    "blocks_ok": 16,
+    "layout_exact": 16,
+    "collapsed_to_trained": 23,
+    "value_and_structure": 16,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 40
+   }
+  },
+  "212": {
+   "n": 16,
+   "well_formed": 0.375,
+   "runs": 1.0,
+   "value_correct": 0.0,
+   "value_and_layout": 0.0,
+   "exact": 0.0,
+   "exact_but_size": 0.0,
+   "code_exact": 0.0,
+   "size_ok": 0.375,
+   "structure_ok": 0.9375,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.25,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 6,
+    "structure_ok": 15,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 4,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "target_off": 1,
+    "ok": 15
+   }
+  },
+  "216": {
+   "n": 30,
+   "well_formed": 0.6,
+   "runs": 1.0,
+   "value_correct": 0.4666666666666667,
+   "value_and_layout": 0.4666666666666667,
+   "exact": 0.4666666666666667,
+   "exact_but_size": 0.4666666666666667,
+   "code_exact": 0.4666666666666667,
+   "size_ok": 0.6,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.4666666666666667,
+   "layout_exact": 0.4666666666666667,
+   "collapsed_to_trained": 0.5333333333333333,
+   "value_and_structure": 0.4666666666666667,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 18,
+    "structure_ok": 30,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 16,
+    "value_and_structure": 14,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 30
+   }
+  },
+  "220": {
+   "n": 17,
+   "well_formed": 0.17647058823529413,
+   "runs": 1.0,
+   "value_correct": 0.11764705882352941,
+   "value_and_layout": 0.11764705882352941,
+   "exact": 0.0,
+   "exact_but_size": 0.11764705882352941,
+   "code_exact": 0.11764705882352941,
+   "size_ok": 0.17647058823529413,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.11764705882352941,
+   "layout_exact": 0.11764705882352941,
+   "collapsed_to_trained": 0.35294117647058826,
+   "value_and_structure": 0.11764705882352941,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 3,
+    "structure_ok": 17,
+    "blocks_ok": 2,
+    "layout_exact": 2,
+    "collapsed_to_trained": 6,
+    "value_and_structure": 2,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 17
+   }
+  },
+  "224": {
+   "n": 10,
+   "well_formed": 0.7,
+   "runs": 1.0,
+   "value_correct": 0.3,
+   "value_and_layout": 0.3,
+   "exact": 0.3,
+   "exact_but_size": 0.3,
+   "code_exact": 0.3,
+   "size_ok": 0.7,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.3,
+   "layout_exact": 0.3,
+   "collapsed_to_trained": 0.5,
+   "value_and_structure": 0.3,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 7,
+    "structure_ok": 10,
+    "blocks_ok": 3,
+    "layout_exact": 3,
+    "collapsed_to_trained": 5,
+    "value_and_structure": 3,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 10
+   }
+  },
+  "228": {
+   "n": 15,
+   "well_formed": 0.2,
+   "runs": 1.0,
+   "value_correct": 0.0,
+   "value_and_layout": 0.0,
+   "exact": 0.0,
+   "exact_but_size": 0.0,
+   "code_exact": 0.0,
+   "size_ok": 0.2,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.5333333333333333,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 3,
+    "structure_ok": 15,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 8,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 15
+   }
+  },
+  "232": {
+   "n": 5,
+   "well_formed": 0.8,
+   "runs": 1.0,
+   "value_correct": 0.8,
+   "value_and_layout": 0.8,
+   "exact": 0.8,
+   "exact_but_size": 0.8,
+   "code_exact": 0.8,
+   "size_ok": 0.8,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.8,
+   "layout_exact": 0.8,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 0.8,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 4,
+    "structure_ok": 5,
+    "blocks_ok": 4,
+    "layout_exact": 4,
+    "collapsed_to_trained": 5,
+    "value_and_structure": 4,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 5
+   }
+  },
+  "236": {
+   "n": 15,
+   "well_formed": 0.2,
+   "runs": 1.0,
+   "value_correct": 0.0,
+   "value_and_layout": 0.0,
+   "exact": 0.0,
+   "exact_but_size": 0.0,
+   "code_exact": 0.0,
+   "size_ok": 0.2,
+   "structure_ok": 0.8,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.5333333333333333,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 3,
+    "structure_ok": 12,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 8,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "target_off": 3,
+    "ok": 12
+   }
+  },
+  "240": {
+   "n": 2,
+   "well_formed": 0.5,
+   "runs": 1.0,
+   "value_correct": 0.0,
+   "value_and_layout": 0.0,
+   "exact": 0.0,
+   "exact_but_size": 0.0,
+   "code_exact": 0.0,
+   "size_ok": 0.5,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.5,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 1,
+    "structure_ok": 2,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 1,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 2
+   }
+  },
+  "244": {
+   "n": 5,
+   "well_formed": 0.2,
+   "runs": 1.0,
+   "value_correct": 0.0,
+   "value_and_layout": 0.0,
+   "exact": 0.0,
+   "exact_but_size": 0.0,
+   "code_exact": 0.0,
+   "size_ok": 0.2,
+   "structure_ok": 0.8,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.6,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 1,
+    "structure_ok": 4,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 3,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "target_off": 1,
+    "ok": 4
+   }
+  }
+ },
+ "by_shape": {
+  "2": {
+   "n": 1000,
+   "counts": {
+    "value_correct": 1000,
+    "exact": 911,
+    "runs": 1000,
+    "well_formed": 911,
+    "value_and_layout": 1000
+   },
+   "value_correct": 1.0,
+   "exact": 0.911,
+   "runs": 1.0,
+   "well_formed": 0.911,
+   "value_and_layout": 1.0,
+   "size_ok": 0.911,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 911,
+    "structure_ok": 1000,
+    "blocks_ok": 1000,
+    "layout_exact": 1000,
+    "collapsed_to_trained": 1000,
+    "value_and_structure": 1000,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234,
+    "F(n) o F(n)": 160,
+    "F(F(n))": 150,
+    "F(n, F(n))": 99,
+    "F(F(n, n), n)": 92,
+    "F(n, n) o F(n, n)": 87,
+    "F(F(n, n))": 47,
+    "F(n) o F(n, n)": 47,
+    "F(F(n), n)": 45,
+    "F(n, n) o F(n)": 39
+   },
+   "call_class": {
+    "ok": 1000
+   }
+  },
+  "3": {
+   "n": 1000,
+   "counts": {
+    "value_correct": 750,
+    "exact": 750,
+    "runs": 999,
+    "well_formed": 809,
+    "value_and_layout": 750
+   },
+   "value_correct": 0.75,
+   "exact": 0.75,
+   "runs": 0.999,
+   "well_formed": 0.809,
+   "value_and_layout": 0.75,
+   "size_ok": 0.809,
+   "structure_ok": 0.993,
+   "blocks_ok": 0.75,
+   "layout_exact": 0.75,
+   "collapsed_to_trained": 0.804,
+   "value_and_structure": 0.75,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 809,
+    "structure_ok": 993,
+    "blocks_ok": 750,
+    "layout_exact": 750,
+    "collapsed_to_trained": 804,
+    "value_and_structure": 750,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n))": 106,
+    "F(F(n)) o F(n)": 101,
+    "F(F(F(n)))": 92,
+    "F(F(F(n, n), n), n)": 33,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(F(F(n, n), n))": 30,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(F(n), n))": 27,
+    "F(F(n, n) o F(n, n), n)": 25,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(n) o F(F(n), n)": 21,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(n, n) o F(F(n), n)": 19,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(n) o F(n), n)": 15,
+    "F(F(n, n), n) o F(n)": 15,
+    "F(n) o F(F(n, n))": 15,
+    "F(F(F(n), n), n)": 12,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 993
+   }
+  }
+ },
+ "by_combo": {
+  "N1:diff": {
+   "n": 167,
+   "counts": {
+    "value_correct": 167,
+    "exact": 167,
+    "runs": 167,
+    "well_formed": 167,
+    "value_and_layout": 167
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 167,
+    "structure_ok": 167,
+    "blocks_ok": 167,
+    "layout_exact": 167,
+    "collapsed_to_trained": 167,
+    "value_and_structure": 167,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n))": 56,
+    "F(F(n, n))": 47,
+    "F(F(n), n)": 45,
+    "F(F(n, n), n)": 19
+   },
+   "call_class": {
+    "ok": 167
+   }
+  },
+  "N1:same": {
+   "n": 167,
+   "counts": {
+    "value_correct": 167,
+    "exact": 131,
+    "runs": 167,
+    "well_formed": 131,
+    "value_and_layout": 167
+   },
+   "value_correct": 1.0,
+   "exact": 0.7844311377245509,
+   "runs": 1.0,
+   "well_formed": 0.7844311377245509,
+   "value_and_layout": 1.0,
+   "size_ok": 0.7844311377245509,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 131,
+    "structure_ok": 167,
+    "blocks_ok": 167,
+    "layout_exact": 167,
+    "collapsed_to_trained": 167,
+    "value_and_structure": 167,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n))": 94,
+    "F(F(n, n), n)": 73
+   },
+   "call_class": {
+    "ok": 167
+   }
+  },
+  "N1P": {
+   "n": 250,
+   "counts": {
+    "value_correct": 250,
+    "exact": 250,
+    "runs": 250,
+    "well_formed": 250,
+    "value_and_layout": 250
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 250,
+    "structure_ok": 250,
+    "blocks_ok": 250,
+    "layout_exact": 250,
+    "collapsed_to_trained": 250,
+    "value_and_structure": 250,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n)) o F(n)": 101,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(F(n, n), n) o F(n)": 15
+   },
+   "call_class": {
+    "ok": 250
+   }
+  },
+  "N2:diff": {
+   "n": 167,
+   "counts": {
+    "value_correct": 167,
+    "exact": 167,
+    "runs": 167,
+    "well_formed": 167,
+    "value_and_layout": 167
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 167,
+    "structure_ok": 167,
+    "blocks_ok": 167,
+    "layout_exact": 167,
+    "collapsed_to_trained": 167,
+    "value_and_structure": 167,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n))": 99,
+    "F(n, F(n, n))": 68
+   },
+   "call_class": {
+    "ok": 167
+   }
+  },
+  "N2:same": {
+   "n": 166,
+   "counts": {
+    "value_correct": 166,
+    "exact": 134,
+    "runs": 166,
+    "well_formed": 134,
+    "value_and_layout": 166
+   },
+   "value_correct": 1.0,
+   "exact": 0.8072289156626506,
+   "runs": 1.0,
+   "well_formed": 0.8072289156626506,
+   "value_and_layout": 1.0,
+   "size_ok": 0.8072289156626506,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 134,
+    "structure_ok": 166,
+    "blocks_ok": 166,
+    "layout_exact": 166,
+    "collapsed_to_trained": 166,
+    "value_and_structure": 166,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 166
+   },
+   "call_class": {
+    "ok": 166
+   }
+  },
+  "N3": {
+   "n": 250,
+   "counts": {
+    "value_correct": 250,
+    "exact": 250,
+    "runs": 250,
+    "well_formed": 250,
+    "value_and_layout": 250
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 250,
+    "structure_ok": 250,
+    "blocks_ok": 250,
+    "layout_exact": 250,
+    "collapsed_to_trained": 250,
+    "value_and_structure": 250,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n)))": 92,
+    "F(F(F(n, n), n), n)": 33,
+    "F(F(F(n, n), n))": 30,
+    "F(F(F(n), n))": 27,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(F(n), n), n)": 12
+   },
+   "call_class": {
+    "ok": 250
+   }
+  },
+  "P3": {
+   "n": 250,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 249,
+    "well_formed": 59,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 0.996,
+   "well_formed": 0.236,
+   "value_and_layout": 0.0,
+   "size_ok": 0.236,
+   "structure_ok": 0.972,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.216,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 59,
+    "structure_ok": 243,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 54,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n, n), n)": 25,
+    "F(F(n) o F(n), n)": 15,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(n, n) o F(F(n), n)": 1,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 243
+   }
+  },
+  "P:diff": {
+   "n": 167,
+   "counts": {
+    "value_correct": 167,
+    "exact": 167,
+    "runs": 167,
+    "well_formed": 167,
+    "value_and_layout": 167
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 167,
+    "structure_ok": 167,
+    "blocks_ok": 167,
+    "layout_exact": 167,
+    "collapsed_to_trained": 167,
+    "value_and_structure": 167,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(n)": 61,
+    "F(n) o F(n, n)": 47,
+    "F(n, n) o F(n)": 39,
+    "F(n, n) o F(n, n)": 20
+   },
+   "call_class": {
+    "ok": 167
+   }
+  },
+  "P:same": {
+   "n": 166,
+   "counts": {
+    "value_correct": 166,
+    "exact": 145,
+    "runs": 166,
+    "well_formed": 145,
+    "value_and_layout": 166
+   },
+   "value_correct": 1.0,
+   "exact": 0.8734939759036144,
+   "runs": 1.0,
+   "well_formed": 0.8734939759036144,
+   "value_and_layout": 1.0,
+   "size_ok": 0.8734939759036144,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 145,
+    "structure_ok": 166,
+    "blocks_ok": 166,
+    "layout_exact": 166,
+    "collapsed_to_trained": 166,
+    "value_and_structure": 166,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(n)": 99,
+    "F(n, n) o F(n, n)": 67
+   },
+   "call_class": {
+    "ok": 166
+   }
+  },
+  "PN1": {
+   "n": 250,
+   "counts": {
+    "value_correct": 250,
+    "exact": 250,
+    "runs": 250,
+    "well_formed": 250,
+    "value_and_layout": 250
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 250,
+    "structure_ok": 250,
+    "blocks_ok": 250,
+    "layout_exact": 250,
+    "collapsed_to_trained": 250,
+    "value_and_structure": 250,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n))": 106,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(n) o F(F(n), n)": 21,
+    "F(n, n) o F(F(n), n)": 18,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(n) o F(F(n, n))": 15
+   },
+   "call_class": {
+    "ok": 250
+   }
+  }
+ },
+ "by_held_out_combo": {
+  "False": {
+   "n": 1750,
+   "counts": {
+    "value_correct": 1750,
+    "exact": 1661,
+    "runs": 1750,
+    "well_formed": 1661,
+    "value_and_layout": 1750
+   },
+   "value_correct": 1.0,
+   "exact": 0.9491428571428572,
+   "runs": 1.0,
+   "well_formed": 0.9491428571428572,
+   "value_and_layout": 1.0,
+   "size_ok": 0.9491428571428572,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 1661,
+    "structure_ok": 1750,
+    "blocks_ok": 1750,
+    "layout_exact": 1750,
+    "collapsed_to_trained": 1750,
+    "value_and_structure": 1750,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234,
+    "F(n) o F(n)": 160,
+    "F(F(n))": 150,
+    "F(n) o F(F(n))": 106,
+    "F(F(n)) o F(n)": 101,
+    "F(n, F(n))": 99,
+    "F(F(n, n), n)": 92,
+    "F(F(F(n)))": 92,
+    "F(n, n) o F(n, n)": 87,
+    "F(F(n, n))": 47,
+    "F(n) o F(n, n)": 47,
+    "F(F(n), n)": 45,
+    "F(n, n) o F(n)": 39,
+    "F(F(F(n, n), n), n)": 33,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(F(F(n, n), n))": 30,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(F(n), n))": 27,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(n) o F(F(n), n)": 21,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(n, n) o F(F(n), n)": 18,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(n, n), n) o F(n)": 15,
+    "F(n) o F(F(n, n))": 15,
+    "F(F(F(n), n), n)": 12
+   },
+   "call_class": {
+    "ok": 1750
+   }
+  },
+  "True": {
+   "n": 250,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 249,
+    "well_formed": 59,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 0.996,
+   "well_formed": 0.236,
+   "value_and_layout": 0.0,
+   "size_ok": 0.236,
+   "structure_ok": 0.972,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.216,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 59,
+    "structure_ok": 243,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 54,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n, n), n)": 25,
+    "F(F(n) o F(n), n)": 15,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(n, n) o F(F(n), n)": 1,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 243
+   }
+  }
+ },
+ "by_in_envelope": {
+  "False": {
+   "n": 90,
+   "counts": {
+    "value_correct": 30,
+    "exact": 28,
+    "runs": 90,
+    "well_formed": 39,
+    "value_and_layout": 30
+   },
+   "value_correct": 0.3333333333333333,
+   "exact": 0.3111111111111111,
+   "runs": 1.0,
+   "well_formed": 0.43333333333333335,
+   "value_and_layout": 0.3333333333333333,
+   "size_ok": 0.43333333333333335,
+   "structure_ok": 0.9555555555555556,
+   "blocks_ok": 0.3333333333333333,
+   "layout_exact": 0.3333333333333333,
+   "collapsed_to_trained": 0.6333333333333333,
+   "value_and_structure": 0.3333333333333333,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 39,
+    "structure_ok": 86,
+    "blocks_ok": 30,
+    "layout_exact": 30,
+    "collapsed_to_trained": 57,
+    "value_and_structure": 30,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n, n), n)": 21,
+    "F(F(F(n)))": 9,
+    "F(n) o F(F(n))": 6,
+    "F(F(n) o F(n), n)": 3,
+    "F(F(n)) o F(n)": 3,
+    "F(F(n))": 2,
+    "F(n) o F(n)": 2,
+    "F(n, n) o F(n, n)": 2,
+    "F(F(n, n) o F(n), n)": 2,
+    "F(n, n) o F(F(n, n), n)": 2,
+    "F(F(n, n))": 1,
+    "F(F(n) o F(n))": 1,
+    "F(F(n, n)) o F(n)": 1,
+    "F(F(n, n), n) o F(n, n)": 1,
+    "F(F(n, n), n) o F(n)": 1
+   },
+   "call_class": {
+    "target_off": 4,
+    "ok": 86
+   }
+  },
+  "True": {
+   "n": 1910,
+   "counts": {
+    "value_correct": 1720,
+    "exact": 1633,
+    "runs": 1909,
+    "well_formed": 1681,
+    "value_and_layout": 1720
+   },
+   "value_correct": 0.900523560209424,
+   "exact": 0.8549738219895288,
+   "runs": 0.9994764397905759,
+   "well_formed": 0.8801047120418848,
+   "value_and_layout": 0.900523560209424,
+   "size_ok": 0.8801047120418848,
+   "structure_ok": 0.9984293193717277,
+   "blocks_ok": 0.900523560209424,
+   "layout_exact": 0.900523560209424,
+   "collapsed_to_trained": 0.9146596858638744,
+   "value_and_structure": 0.900523560209424,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 1681,
+    "structure_ok": 1907,
+    "blocks_ok": 1720,
+    "layout_exact": 1720,
+    "collapsed_to_trained": 1747,
+    "value_and_structure": 1720,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234,
+    "F(n) o F(n)": 158,
+    "F(F(n))": 148,
+    "F(n) o F(F(n))": 100,
+    "F(n, F(n))": 99,
+    "F(F(n)) o F(n)": 98,
+    "F(F(n, n), n)": 92,
+    "F(n, n) o F(n, n)": 85,
+    "F(F(F(n)))": 83,
+    "F(n) o F(n, n)": 47,
+    "F(F(n, n))": 46,
+    "F(F(n), n)": 45,
+    "F(n, n) o F(n)": 39,
+    "F(F(F(n, n), n), n)": 33,
+    "F(n, n) o F(F(n, n), n)": 31,
+    "F(F(F(n, n), n))": 30,
+    "F(F(F(n), n))": 27,
+    "F(F(n, n), n) o F(n, n)": 27,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n, n)) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(n) o F(F(n), n)": 21,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(n, n) o F(F(n), n)": 19,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(F(F(n, n)), n)": 16,
+    "F(n) o F(F(n, n))": 15,
+    "F(F(n, n), n) o F(n)": 14,
+    "F(F(F(n), n), n)": 12,
+    "F(F(n) o F(n), n)": 12,
+    "F(F(n, n) o F(n), n)": 10,
+    "F(F(n, n) o F(n, n), n)": 4
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 2,
+    "ok": 1907
+   }
+  }
+ },
+ "by_n_calls": {
+  "2": {
+   "n": 1000,
+   "counts": {
+    "value_correct": 1000,
+    "exact": 911,
+    "runs": 1000,
+    "well_formed": 911,
+    "value_and_layout": 1000
+   },
+   "value_correct": 1.0,
+   "exact": 0.911,
+   "runs": 1.0,
+   "well_formed": 0.911,
+   "value_and_layout": 1.0,
+   "size_ok": 0.911,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 911,
+    "structure_ok": 1000,
+    "blocks_ok": 1000,
+    "layout_exact": 1000,
+    "collapsed_to_trained": 1000,
+    "value_and_structure": 1000,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234,
+    "F(n) o F(n)": 160,
+    "F(F(n))": 150,
+    "F(n, F(n))": 99,
+    "F(F(n, n), n)": 92,
+    "F(n, n) o F(n, n)": 87,
+    "F(F(n, n))": 47,
+    "F(n) o F(n, n)": 47,
+    "F(F(n), n)": 45,
+    "F(n, n) o F(n)": 39
+   },
+   "call_class": {
+    "ok": 1000
+   }
+  },
+  "3": {
+   "n": 1000,
+   "counts": {
+    "value_correct": 750,
+    "exact": 750,
+    "runs": 999,
+    "well_formed": 809,
+    "value_and_layout": 750
+   },
+   "value_correct": 0.75,
+   "exact": 0.75,
+   "runs": 0.999,
+   "well_formed": 0.809,
+   "value_and_layout": 0.75,
+   "size_ok": 0.809,
+   "structure_ok": 0.993,
+   "blocks_ok": 0.75,
+   "layout_exact": 0.75,
+   "collapsed_to_trained": 0.804,
+   "value_and_structure": 0.75,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 809,
+    "structure_ok": 993,
+    "blocks_ok": 750,
+    "layout_exact": 750,
+    "collapsed_to_trained": 804,
+    "value_and_structure": 750,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n))": 106,
+    "F(F(n)) o F(n)": 101,
+    "F(F(F(n)))": 92,
+    "F(F(F(n, n), n), n)": 33,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(F(F(n, n), n))": 30,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(F(n), n))": 27,
+    "F(F(n, n) o F(n, n), n)": 25,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(n) o F(F(n), n)": 21,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(n, n) o F(F(n), n)": 19,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(n) o F(n), n)": 15,
+    "F(F(n, n), n) o F(n)": 15,
+    "F(n) o F(F(n, n))": 15,
+    "F(F(F(n), n), n)": 12,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 993
+   }
+  }
+ },
+ "by_skeleton": {
+  "(F(n) o F(n)) o F(n)": {
+   "n": 108,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 107,
+    "well_formed": 6,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 0.9907407407407407,
+   "well_formed": 0.05555555555555555,
+   "value_and_layout": 0.0,
+   "size_ok": 0.05555555555555555,
+   "structure_ok": 0.9814814814814815,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.1111111111111111,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 6,
+    "structure_ok": 106,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 12,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n) o F(n), n)": 11,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 1,
+    "ok": 106
+   }
+  },
+  "(F(n) o F(n)) o F(n, n)": {
+   "n": 23,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 23,
+    "well_formed": 11,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.4782608695652174,
+   "value_and_layout": 0.0,
+   "size_ok": 0.4782608695652174,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.17391304347826086,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 11,
+    "structure_ok": 23,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 4,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n) o F(n), n)": 4
+   },
+   "call_class": {
+    "ok": 23
+   }
+  },
+  "(F(n) o F(n, n)) o F(n)": {
+   "n": 17,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 17,
+    "well_formed": 11,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.6470588235294118,
+   "value_and_layout": 0.0,
+   "size_ok": 0.6470588235294118,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 11,
+    "structure_ok": 17,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 17
+   }
+  },
+  "(F(n) o F(n, n)) o F(n, n)": {
+   "n": 18,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 18,
+    "well_formed": 8,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.4444444444444444,
+   "value_and_layout": 0.0,
+   "size_ok": 0.4444444444444444,
+   "structure_ok": 0.9444444444444444,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 17,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "target_off": 1,
+    "ok": 17
+   }
+  },
+  "(F(n, n) o F(n)) o F(n)": {
+   "n": 22,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 22,
+    "well_formed": 7,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.3181818181818182,
+   "value_and_layout": 0.0,
+   "size_ok": 0.3181818181818182,
+   "structure_ok": 1.0,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.3181818181818182,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 7,
+    "structure_ok": 22,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 7,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n), n)": 6,
+    "F(n, n) o F(F(n), n)": 1
+   },
+   "call_class": {
+    "ok": 22
+   }
+  },
+  "(F(n, n) o F(n)) o F(n, n)": {
+   "n": 17,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 17,
+    "well_formed": 10,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.5882352941176471,
+   "value_and_layout": 0.0,
+   "size_ok": 0.5882352941176471,
+   "structure_ok": 0.9411764705882353,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.35294117647058826,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 16,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 6,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n), n)": 6
+   },
+   "call_class": {
+    "target_off": 1,
+    "ok": 16
+   }
+  },
+  "(F(n, n) o F(n, n)) o F(n)": {
+   "n": 19,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 19,
+    "well_formed": 3,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.15789473684210525,
+   "value_and_layout": 0.0,
+   "size_ok": 0.15789473684210525,
+   "structure_ok": 0.8947368421052632,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.5263157894736842,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 3,
+    "structure_ok": 17,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 10,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n, n), n)": 10
+   },
+   "call_class": {
+    "target_off": 2,
+    "ok": 17
+   }
+  },
+  "(F(n, n) o F(n, n)) o F(n, n)": {
+   "n": 26,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 26,
+    "well_formed": 3,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.11538461538461539,
+   "value_and_layout": 0.0,
+   "size_ok": 0.11538461538461539,
+   "structure_ok": 0.9615384615384616,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.5769230769230769,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 3,
+    "structure_ok": 25,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 15,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n, n), n)": 15
+   },
+   "call_class": {
+    "target_off": 1,
+    "ok": 25
+   }
+  },
+  "F(F(F(n)))": {
+   "n": 92,
+   "counts": {
+    "value_correct": 92,
+    "exact": 92,
+    "runs": 92,
+    "well_formed": 92,
+    "value_and_layout": 92
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 92,
+    "structure_ok": 92,
+    "blocks_ok": 92,
+    "layout_exact": 92,
+    "collapsed_to_trained": 92,
+    "value_and_structure": 92,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n)))": 92
+   },
+   "call_class": {
+    "ok": 92
+   }
+  },
+  "F(F(F(n)), n)": {
+   "n": 20,
+   "counts": {
+    "value_correct": 20,
+    "exact": 20,
+    "runs": 20,
+    "well_formed": 20,
+    "value_and_layout": 20
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 20,
+    "structure_ok": 20,
+    "blocks_ok": 20,
+    "layout_exact": 20,
+    "collapsed_to_trained": 20,
+    "value_and_structure": 20,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n)), n)": 20
+   },
+   "call_class": {
+    "ok": 20
+   }
+  },
+  "F(F(F(n), n))": {
+   "n": 27,
+   "counts": {
+    "value_correct": 27,
+    "exact": 27,
+    "runs": 27,
+    "well_formed": 27,
+    "value_and_layout": 27
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 27,
+    "structure_ok": 27,
+    "blocks_ok": 27,
+    "layout_exact": 27,
+    "collapsed_to_trained": 27,
+    "value_and_structure": 27,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n), n))": 27
+   },
+   "call_class": {
+    "ok": 27
+   }
+  },
+  "F(F(F(n), n), n)": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 12,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n), n), n)": 12
+   },
+   "call_class": {
+    "ok": 12
+   }
+  },
+  "F(F(F(n, n)))": {
+   "n": 20,
+   "counts": {
+    "value_correct": 20,
+    "exact": 20,
+    "runs": 20,
+    "well_formed": 20,
+    "value_and_layout": 20
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 20,
+    "structure_ok": 20,
+    "blocks_ok": 20,
+    "layout_exact": 20,
+    "collapsed_to_trained": 20,
+    "value_and_structure": 20,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n, n)))": 20
+   },
+   "call_class": {
+    "ok": 20
+   }
+  },
+  "F(F(F(n, n)), n)": {
+   "n": 16,
+   "counts": {
+    "value_correct": 16,
+    "exact": 16,
+    "runs": 16,
+    "well_formed": 16,
+    "value_and_layout": 16
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 16,
+    "structure_ok": 16,
+    "blocks_ok": 16,
+    "layout_exact": 16,
+    "collapsed_to_trained": 16,
+    "value_and_structure": 16,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n, n)), n)": 16
+   },
+   "call_class": {
+    "ok": 16
+   }
+  },
+  "F(F(F(n, n), n))": {
+   "n": 30,
+   "counts": {
+    "value_correct": 30,
+    "exact": 30,
+    "runs": 30,
+    "well_formed": 30,
+    "value_and_layout": 30
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 30,
+    "structure_ok": 30,
+    "blocks_ok": 30,
+    "layout_exact": 30,
+    "collapsed_to_trained": 30,
+    "value_and_structure": 30,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n, n), n))": 30
+   },
+   "call_class": {
+    "ok": 30
+   }
+  },
+  "F(F(F(n, n), n), n)": {
+   "n": 33,
+   "counts": {
+    "value_correct": 33,
+    "exact": 33,
+    "runs": 33,
+    "well_formed": 33,
+    "value_and_layout": 33
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 33,
+    "structure_ok": 33,
+    "blocks_ok": 33,
+    "layout_exact": 33,
+    "collapsed_to_trained": 33,
+    "value_and_structure": 33,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n, n), n), n)": 33
+   },
+   "call_class": {
+    "ok": 33
+   }
+  },
+  "F(F(n))": {
+   "n": 150,
+   "counts": {
+    "value_correct": 150,
+    "exact": 126,
+    "runs": 150,
+    "well_formed": 126,
+    "value_and_layout": 150
+   },
+   "value_correct": 1.0,
+   "exact": 0.84,
+   "runs": 1.0,
+   "well_formed": 0.84,
+   "value_and_layout": 1.0,
+   "size_ok": 0.84,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 126,
+    "structure_ok": 150,
+    "blocks_ok": 150,
+    "layout_exact": 150,
+    "collapsed_to_trained": 150,
+    "value_and_structure": 150,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n))": 150
+   },
+   "call_class": {
+    "ok": 150
+   }
+  },
+  "F(F(n)) o F(n)": {
+   "n": 101,
+   "counts": {
+    "value_correct": 101,
+    "exact": 101,
+    "runs": 101,
+    "well_formed": 101,
+    "value_and_layout": 101
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 101,
+    "structure_ok": 101,
+    "blocks_ok": 101,
+    "layout_exact": 101,
+    "collapsed_to_trained": 101,
+    "value_and_structure": 101,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n)) o F(n)": 101
+   },
+   "call_class": {
+    "ok": 101
+   }
+  },
+  "F(F(n)) o F(n, n)": {
+   "n": 21,
+   "counts": {
+    "value_correct": 21,
+    "exact": 21,
+    "runs": 21,
+    "well_formed": 21,
+    "value_and_layout": 21
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 21,
+    "structure_ok": 21,
+    "blocks_ok": 21,
+    "layout_exact": 21,
+    "collapsed_to_trained": 21,
+    "value_and_structure": 21,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n)) o F(n, n)": 21
+   },
+   "call_class": {
+    "ok": 21
+   }
+  },
+  "F(F(n), n)": {
+   "n": 45,
+   "counts": {
+    "value_correct": 45,
+    "exact": 45,
+    "runs": 45,
+    "well_formed": 45,
+    "value_and_layout": 45
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 45,
+    "structure_ok": 45,
+    "blocks_ok": 45,
+    "layout_exact": 45,
+    "collapsed_to_trained": 45,
+    "value_and_structure": 45,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n), n)": 45
+   },
+   "call_class": {
+    "ok": 45
+   }
+  },
+  "F(F(n), n) o F(n)": {
+   "n": 22,
+   "counts": {
+    "value_correct": 22,
+    "exact": 22,
+    "runs": 22,
+    "well_formed": 22,
+    "value_and_layout": 22
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 22,
+    "structure_ok": 22,
+    "blocks_ok": 22,
+    "layout_exact": 22,
+    "collapsed_to_trained": 22,
+    "value_and_structure": 22,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n), n) o F(n)": 22
+   },
+   "call_class": {
+    "ok": 22
+   }
+  },
+  "F(F(n), n) o F(n, n)": {
+   "n": 23,
+   "counts": {
+    "value_correct": 23,
+    "exact": 23,
+    "runs": 23,
+    "well_formed": 23,
+    "value_and_layout": 23
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 23,
+    "structure_ok": 23,
+    "blocks_ok": 23,
+    "layout_exact": 23,
+    "collapsed_to_trained": 23,
+    "value_and_structure": 23,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n), n) o F(n, n)": 23
+   },
+   "call_class": {
+    "ok": 23
+   }
+  },
+  "F(F(n, n))": {
+   "n": 47,
+   "counts": {
+    "value_correct": 47,
+    "exact": 47,
+    "runs": 47,
+    "well_formed": 47,
+    "value_and_layout": 47
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 47,
+    "structure_ok": 47,
+    "blocks_ok": 47,
+    "layout_exact": 47,
+    "collapsed_to_trained": 47,
+    "value_and_structure": 47,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n))": 47
+   },
+   "call_class": {
+    "ok": 47
+   }
+  },
+  "F(F(n, n)) o F(n)": {
+   "n": 23,
+   "counts": {
+    "value_correct": 23,
+    "exact": 23,
+    "runs": 23,
+    "well_formed": 23,
+    "value_and_layout": 23
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 23,
+    "structure_ok": 23,
+    "blocks_ok": 23,
+    "layout_exact": 23,
+    "collapsed_to_trained": 23,
+    "value_and_structure": 23,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n)) o F(n)": 23
+   },
+   "call_class": {
+    "ok": 23
+   }
+  },
+  "F(F(n, n)) o F(n, n)": {
+   "n": 17,
+   "counts": {
+    "value_correct": 17,
+    "exact": 17,
+    "runs": 17,
+    "well_formed": 17,
+    "value_and_layout": 17
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 17,
+    "structure_ok": 17,
+    "blocks_ok": 17,
+    "layout_exact": 17,
+    "collapsed_to_trained": 17,
+    "value_and_structure": 17,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n)) o F(n, n)": 17
+   },
+   "call_class": {
+    "ok": 17
+   }
+  },
+  "F(F(n, n), n)": {
+   "n": 92,
+   "counts": {
+    "value_correct": 92,
+    "exact": 80,
+    "runs": 92,
+    "well_formed": 80,
+    "value_and_layout": 92
+   },
+   "value_correct": 1.0,
+   "exact": 0.8695652173913043,
+   "runs": 1.0,
+   "well_formed": 0.8695652173913043,
+   "value_and_layout": 1.0,
+   "size_ok": 0.8695652173913043,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 80,
+    "structure_ok": 92,
+    "blocks_ok": 92,
+    "layout_exact": 92,
+    "collapsed_to_trained": 92,
+    "value_and_structure": 92,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n), n)": 92
+   },
+   "call_class": {
+    "ok": 92
+   }
+  },
+  "F(F(n, n), n) o F(n)": {
+   "n": 15,
+   "counts": {
+    "value_correct": 15,
+    "exact": 15,
+    "runs": 15,
+    "well_formed": 15,
+    "value_and_layout": 15
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 15,
+    "structure_ok": 15,
+    "blocks_ok": 15,
+    "layout_exact": 15,
+    "collapsed_to_trained": 15,
+    "value_and_structure": 15,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n), n) o F(n)": 15
+   },
+   "call_class": {
+    "ok": 15
+   }
+  },
+  "F(F(n, n), n) o F(n, n)": {
+   "n": 28,
+   "counts": {
+    "value_correct": 28,
+    "exact": 28,
+    "runs": 28,
+    "well_formed": 28,
+    "value_and_layout": 28
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 28,
+    "structure_ok": 28,
+    "blocks_ok": 28,
+    "layout_exact": 28,
+    "collapsed_to_trained": 28,
+    "value_and_structure": 28,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n), n) o F(n, n)": 28
+   },
+   "call_class": {
+    "ok": 28
+   }
+  },
+  "F(n) o F(F(n))": {
+   "n": 106,
+   "counts": {
+    "value_correct": 106,
+    "exact": 106,
+    "runs": 106,
+    "well_formed": 106,
+    "value_and_layout": 106
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 106,
+    "structure_ok": 106,
+    "blocks_ok": 106,
+    "layout_exact": 106,
+    "collapsed_to_trained": 106,
+    "value_and_structure": 106,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n))": 106
+   },
+   "call_class": {
+    "ok": 106
+   }
+  },
+  "F(n) o F(F(n), n)": {
+   "n": 21,
+   "counts": {
+    "value_correct": 21,
+    "exact": 21,
+    "runs": 21,
+    "well_formed": 21,
+    "value_and_layout": 21
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 21,
+    "structure_ok": 21,
+    "blocks_ok": 21,
+    "layout_exact": 21,
+    "collapsed_to_trained": 21,
+    "value_and_structure": 21,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n), n)": 21
+   },
+   "call_class": {
+    "ok": 21
+   }
+  },
+  "F(n) o F(F(n, n))": {
+   "n": 15,
+   "counts": {
+    "value_correct": 15,
+    "exact": 15,
+    "runs": 15,
+    "well_formed": 15,
+    "value_and_layout": 15
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 15,
+    "structure_ok": 15,
+    "blocks_ok": 15,
+    "layout_exact": 15,
+    "collapsed_to_trained": 15,
+    "value_and_structure": 15,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n, n))": 15
+   },
+   "call_class": {
+    "ok": 15
+   }
+  },
+  "F(n) o F(F(n, n), n)": {
+   "n": 23,
+   "counts": {
+    "value_correct": 23,
+    "exact": 23,
+    "runs": 23,
+    "well_formed": 23,
+    "value_and_layout": 23
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 23,
+    "structure_ok": 23,
+    "blocks_ok": 23,
+    "layout_exact": 23,
+    "collapsed_to_trained": 23,
+    "value_and_structure": 23,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n, n), n)": 23
+   },
+   "call_class": {
+    "ok": 23
+   }
+  },
+  "F(n) o F(n)": {
+   "n": 160,
+   "counts": {
+    "value_correct": 160,
+    "exact": 159,
+    "runs": 160,
+    "well_formed": 159,
+    "value_and_layout": 160
+   },
+   "value_correct": 1.0,
+   "exact": 0.99375,
+   "runs": 1.0,
+   "well_formed": 0.99375,
+   "value_and_layout": 1.0,
+   "size_ok": 0.99375,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 159,
+    "structure_ok": 160,
+    "blocks_ok": 160,
+    "layout_exact": 160,
+    "collapsed_to_trained": 160,
+    "value_and_structure": 160,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(n)": 160
+   },
+   "call_class": {
+    "ok": 160
+   }
+  },
+  "F(n) o F(n, n)": {
+   "n": 47,
+   "counts": {
+    "value_correct": 47,
+    "exact": 47,
+    "runs": 47,
+    "well_formed": 47,
+    "value_and_layout": 47
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 47,
+    "structure_ok": 47,
+    "blocks_ok": 47,
+    "layout_exact": 47,
+    "collapsed_to_trained": 47,
+    "value_and_structure": 47,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(n, n)": 47
+   },
+   "call_class": {
+    "ok": 47
+   }
+  },
+  "F(n, F(n))": {
+   "n": 99,
+   "counts": {
+    "value_correct": 99,
+    "exact": 99,
+    "runs": 99,
+    "well_formed": 99,
+    "value_and_layout": 99
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 99,
+    "structure_ok": 99,
+    "blocks_ok": 99,
+    "layout_exact": 99,
+    "collapsed_to_trained": 99,
+    "value_and_structure": 99,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n))": 99
+   },
+   "call_class": {
+    "ok": 99
+   }
+  },
+  "F(n, F(n, n))": {
+   "n": 234,
+   "counts": {
+    "value_correct": 234,
+    "exact": 202,
+    "runs": 234,
+    "well_formed": 202,
+    "value_and_layout": 234
+   },
+   "value_correct": 1.0,
+   "exact": 0.8632478632478633,
+   "runs": 1.0,
+   "well_formed": 0.8632478632478633,
+   "value_and_layout": 1.0,
+   "size_ok": 0.8632478632478633,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 202,
+    "structure_ok": 234,
+    "blocks_ok": 234,
+    "layout_exact": 234,
+    "collapsed_to_trained": 234,
+    "value_and_structure": 234,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234
+   },
+   "call_class": {
+    "ok": 234
+   }
+  },
+  "F(n, n) o F(F(n))": {
+   "n": 17,
+   "counts": {
+    "value_correct": 17,
+    "exact": 17,
+    "runs": 17,
+    "well_formed": 17,
+    "value_and_layout": 17
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 17,
+    "structure_ok": 17,
+    "blocks_ok": 17,
+    "layout_exact": 17,
+    "collapsed_to_trained": 17,
+    "value_and_structure": 17,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, n) o F(F(n))": 17
+   },
+   "call_class": {
+    "ok": 17
+   }
+  },
+  "F(n, n) o F(F(n), n)": {
+   "n": 18,
+   "counts": {
+    "value_correct": 18,
+    "exact": 18,
+    "runs": 18,
+    "well_formed": 18,
+    "value_and_layout": 18
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 18,
+    "structure_ok": 18,
+    "blocks_ok": 18,
+    "layout_exact": 18,
+    "collapsed_to_trained": 18,
+    "value_and_structure": 18,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, n) o F(F(n), n)": 18
+   },
+   "call_class": {
+    "ok": 18
+   }
+  },
+  "F(n, n) o F(F(n, n))": {
+   "n": 17,
+   "counts": {
+    "value_correct": 17,
+    "exact": 17,
+    "runs": 17,
+    "well_formed": 17,
+    "value_and_layout": 17
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 17,
+    "structure_ok": 17,
+    "blocks_ok": 17,
+    "layout_exact": 17,
+    "collapsed_to_trained": 17,
+    "value_and_structure": 17,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, n) o F(F(n, n))": 17
+   },
+   "call_class": {
+    "ok": 17
+   }
+  },
+  "F(n, n) o F(F(n, n), n)": {
+   "n": 33,
+   "counts": {
+    "value_correct": 33,
+    "exact": 33,
+    "runs": 33,
+    "well_formed": 33,
+    "value_and_layout": 33
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 33,
+    "structure_ok": 33,
+    "blocks_ok": 33,
+    "layout_exact": 33,
+    "collapsed_to_trained": 33,
+    "value_and_structure": 33,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, n) o F(F(n, n), n)": 33
+   },
+   "call_class": {
+    "ok": 33
+   }
+  },
+  "F(n, n) o F(n)": {
+   "n": 39,
+   "counts": {
+    "value_correct": 39,
+    "exact": 39,
+    "runs": 39,
+    "well_formed": 39,
+    "value_and_layout": 39
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 39,
+    "structure_ok": 39,
+    "blocks_ok": 39,
+    "layout_exact": 39,
+    "collapsed_to_trained": 39,
+    "value_and_structure": 39,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, n) o F(n)": 39
+   },
+   "call_class": {
+    "ok": 39
+   }
+  },
+  "F(n, n) o F(n, n)": {
+   "n": 87,
+   "counts": {
+    "value_correct": 87,
+    "exact": 67,
+    "runs": 87,
+    "well_formed": 67,
+    "value_and_layout": 87
+   },
+   "value_correct": 1.0,
+   "exact": 0.7701149425287356,
+   "runs": 1.0,
+   "well_formed": 0.7701149425287356,
+   "value_and_layout": 1.0,
+   "size_ok": 0.7701149425287356,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 67,
+    "structure_ok": 87,
+    "blocks_ok": 87,
+    "layout_exact": 87,
+    "collapsed_to_trained": 87,
+    "value_and_structure": 87,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, n) o F(n, n)": 87
+   },
+   "call_class": {
+    "ok": 87
+   }
+  }
+ },
+ "by_form_class": {
+  "anchor2": {
+   "n": 1000,
+   "counts": {
+    "value_correct": 1000,
+    "exact": 911,
+    "runs": 1000,
+    "well_formed": 911,
+    "value_and_layout": 1000
+   },
+   "value_correct": 1.0,
+   "exact": 0.911,
+   "runs": 1.0,
+   "well_formed": 0.911,
+   "value_and_layout": 1.0,
+   "size_ok": 0.911,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 911,
+    "structure_ok": 1000,
+    "blocks_ok": 1000,
+    "layout_exact": 1000,
+    "collapsed_to_trained": 1000,
+    "value_and_structure": 1000,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234,
+    "F(n) o F(n)": 160,
+    "F(F(n))": 150,
+    "F(n, F(n))": 99,
+    "F(F(n, n), n)": 92,
+    "F(n, n) o F(n, n)": 87,
+    "F(F(n, n))": 47,
+    "F(n) o F(n, n)": 47,
+    "F(F(n), n)": 45,
+    "F(n, n) o F(n)": 39
+   },
+   "call_class": {
+    "ok": 1000
+   }
+  },
+  "anchor3": {
+   "n": 500,
+   "counts": {
+    "value_correct": 500,
+    "exact": 500,
+    "runs": 500,
+    "well_formed": 500,
+    "value_and_layout": 500
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 500,
+    "structure_ok": 500,
+    "blocks_ok": 500,
+    "layout_exact": 500,
+    "collapsed_to_trained": 500,
+    "value_and_structure": 500,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n)) o F(n)": 101,
+    "F(F(F(n)))": 92,
+    "F(F(F(n, n), n), n)": 33,
+    "F(F(F(n, n), n))": 30,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(F(n), n))": 27,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(n, n), n) o F(n)": 15,
+    "F(F(F(n), n), n)": 12
+   },
+   "call_class": {
+    "ok": 500
+   }
+  },
+  "beyond": {
+   "n": 250,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 249,
+    "well_formed": 59,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 0.996,
+   "well_formed": 0.236,
+   "value_and_layout": 0.0,
+   "size_ok": 0.236,
+   "structure_ok": 0.972,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.216,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 59,
+    "structure_ok": 243,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 54,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n, n), n)": 25,
+    "F(F(n) o F(n), n)": 15,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(n, n) o F(F(n), n)": 1,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 243
+   }
+  },
+  "bulk": {
+   "n": 233,
+   "counts": {
+    "value_correct": 233,
+    "exact": 233,
+    "runs": 233,
+    "well_formed": 233,
+    "value_and_layout": 233
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 233,
+    "structure_ok": 233,
+    "blocks_ok": 233,
+    "layout_exact": 233,
+    "collapsed_to_trained": 233,
+    "value_and_structure": 233,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n))": 106,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(n) o F(F(n), n)": 21,
+    "F(n, n) o F(F(n), n)": 18,
+    "F(n, n) o F(F(n))": 17,
+    "F(n) o F(F(n, n))": 15
+   },
+   "call_class": {
+    "ok": 233
+   }
+  },
+  "d30": {
+   "n": 17,
+   "counts": {
+    "value_correct": 17,
+    "exact": 17,
+    "runs": 17,
+    "well_formed": 17,
+    "value_and_layout": 17
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 17,
+    "structure_ok": 17,
+    "blocks_ok": 17,
+    "layout_exact": 17,
+    "collapsed_to_trained": 17,
+    "value_and_structure": 17,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, n) o F(F(n, n))": 17
+   },
+   "call_class": {
+    "ok": 17
+   }
+  }
+ },
+ "by_tier": {
+  "beyond_op": {
+   "n": 250,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 249,
+    "well_formed": 59,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 0.996,
+   "well_formed": 0.236,
+   "value_and_layout": 0.0,
+   "size_ok": 0.236,
+   "structure_ok": 0.972,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.216,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 59,
+    "structure_ok": 243,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 54,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n, n), n)": 25,
+    "F(F(n) o F(n), n)": 15,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(n, n) o F(F(n), n)": 1,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 243
+   }
+  },
+  "trained": {
+   "n": 1750,
+   "counts": {
+    "value_correct": 1750,
+    "exact": 1661,
+    "runs": 1750,
+    "well_formed": 1661,
+    "value_and_layout": 1750
+   },
+   "value_correct": 1.0,
+   "exact": 0.9491428571428572,
+   "runs": 1.0,
+   "well_formed": 0.9491428571428572,
+   "value_and_layout": 1.0,
+   "size_ok": 0.9491428571428572,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 1661,
+    "structure_ok": 1750,
+    "blocks_ok": 1750,
+    "layout_exact": 1750,
+    "collapsed_to_trained": 1750,
+    "value_and_structure": 1750,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234,
+    "F(n) o F(n)": 160,
+    "F(F(n))": 150,
+    "F(n) o F(F(n))": 106,
+    "F(F(n)) o F(n)": 101,
+    "F(n, F(n))": 99,
+    "F(F(n, n), n)": 92,
+    "F(F(F(n)))": 92,
+    "F(n, n) o F(n, n)": 87,
+    "F(F(n, n))": 47,
+    "F(n) o F(n, n)": 47,
+    "F(F(n), n)": 45,
+    "F(n, n) o F(n)": 39,
+    "F(F(F(n, n), n), n)": 33,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(F(F(n, n), n))": 30,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(F(n), n))": 27,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(n) o F(F(n), n)": 21,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(n, n) o F(F(n), n)": 18,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(n, n), n) o F(n)": 15,
+    "F(n) o F(F(n, n))": 15,
+    "F(F(F(n), n), n)": 12
+   },
+   "call_class": {
+    "ok": 1750
+   }
+  }
+ },
+ "by_name_needed": {
+  "False": {
+   "n": 1001,
+   "counts": {
+    "value_correct": 885,
+    "exact": 885,
+    "runs": 1001,
+    "well_formed": 935,
+    "value_and_layout": 885
+   },
+   "value_correct": 0.8841158841158842,
+   "exact": 0.8841158841158842,
+   "runs": 1.0,
+   "well_formed": 0.9340659340659341,
+   "value_and_layout": 0.8841158841158842,
+   "size_ok": 0.9340659340659341,
+   "structure_ok": 0.996003996003996,
+   "blocks_ok": 0.8841158841158842,
+   "layout_exact": 0.8841158841158842,
+   "collapsed_to_trained": 0.9110889110889111,
+   "value_and_structure": 0.8841158841158842,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 935,
+    "structure_ok": 997,
+    "blocks_ok": 885,
+    "layout_exact": 885,
+    "collapsed_to_trained": 912,
+    "value_and_structure": 885,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n))": 99,
+    "F(n, F(n, n))": 84,
+    "F(n) o F(n)": 55,
+    "F(F(n, n))": 47,
+    "F(n) o F(n, n)": 47,
+    "F(F(n), n)": 45,
+    "F(F(n))": 44,
+    "F(F(n, n), n)": 41,
+    "F(n, n) o F(n)": 39,
+    "F(F(F(n, n), n))": 30,
+    "F(n, n) o F(n, n)": 27,
+    "F(F(F(n), n))": 27,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(n) o F(F(n), n)": 21,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(n, n) o F(F(n), n)": 19,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(n, n), n) o F(n)": 15,
+    "F(n) o F(F(n, n))": 15,
+    "F(F(F(n), n), n)": 12,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(F(n, n) o F(n, n), n)": 10,
+    "F(F(n) o F(n), n)": 4
+   },
+   "call_class": {
+    "target_off": 4,
+    "ok": 997
+   }
+  },
+  "True": {
+   "n": 999,
+   "counts": {
+    "value_correct": 865,
+    "exact": 776,
+    "runs": 998,
+    "well_formed": 785,
+    "value_and_layout": 865
+   },
+   "value_correct": 0.8658658658658659,
+   "exact": 0.7767767767767768,
+   "runs": 0.998998998998999,
+   "well_formed": 0.7857857857857858,
+   "value_and_layout": 0.8658658658658659,
+   "size_ok": 0.7857857857857858,
+   "structure_ok": 0.996996996996997,
+   "blocks_ok": 0.8658658658658659,
+   "layout_exact": 0.8658658658658659,
+   "collapsed_to_trained": 0.8928928928928929,
+   "value_and_structure": 0.8658658658658659,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 785,
+    "structure_ok": 996,
+    "blocks_ok": 865,
+    "layout_exact": 865,
+    "collapsed_to_trained": 892,
+    "value_and_structure": 865,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 150,
+    "F(F(n))": 106,
+    "F(n) o F(F(n))": 106,
+    "F(n) o F(n)": 105,
+    "F(F(n)) o F(n)": 101,
+    "F(F(F(n)))": 92,
+    "F(n, n) o F(n, n)": 60,
+    "F(F(n, n), n)": 51,
+    "F(F(F(n, n), n), n)": 33,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(n, n) o F(n, n), n)": 15,
+    "F(F(n) o F(n), n)": 11,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 2,
+    "ok": 996
+   }
+  }
+ },
+ "by_control_matched": {
+  "None": {
+   "n": 2000,
+   "counts": {
+    "value_correct": 1750,
+    "exact": 1661,
+    "runs": 1999,
+    "well_formed": 1720,
+    "value_and_layout": 1750
+   },
+   "value_correct": 0.875,
+   "exact": 0.8305,
+   "runs": 0.9995,
+   "well_formed": 0.86,
+   "value_and_layout": 0.875,
+   "size_ok": 0.86,
+   "structure_ok": 0.9965,
+   "blocks_ok": 0.875,
+   "layout_exact": 0.875,
+   "collapsed_to_trained": 0.902,
+   "value_and_structure": 0.875,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 1720,
+    "structure_ok": 1993,
+    "blocks_ok": 1750,
+    "layout_exact": 1750,
+    "collapsed_to_trained": 1804,
+    "value_and_structure": 1750,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234,
+    "F(n) o F(n)": 160,
+    "F(F(n))": 150,
+    "F(n) o F(F(n))": 106,
+    "F(F(n)) o F(n)": 101,
+    "F(n, F(n))": 99,
+    "F(F(n, n), n)": 92,
+    "F(F(F(n)))": 92,
+    "F(n, n) o F(n, n)": 87,
+    "F(F(n, n))": 47,
+    "F(n) o F(n, n)": 47,
+    "F(F(n), n)": 45,
+    "F(n, n) o F(n)": 39,
+    "F(F(F(n, n), n), n)": 33,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(F(F(n, n), n))": 30,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(F(n), n))": 27,
+    "F(F(n, n) o F(n, n), n)": 25,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(n) o F(F(n), n)": 21,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(n, n) o F(F(n), n)": 19,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(n) o F(n), n)": 15,
+    "F(F(n, n), n) o F(n)": 15,
+    "F(n) o F(F(n, n))": 15,
+    "F(F(F(n), n), n)": 12,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 1993
+   }
+  }
+ },
+ "by_old_family": {
+  "N1": {
+   "n": 334,
+   "counts": {
+    "value_correct": 334,
+    "exact": 298,
+    "runs": 334,
+    "well_formed": 298,
+    "value_and_layout": 334
+   },
+   "value_correct": 1.0,
+   "exact": 0.8922155688622755,
+   "runs": 1.0,
+   "well_formed": 0.8922155688622755,
+   "value_and_layout": 1.0,
+   "size_ok": 0.8922155688622755,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 298,
+    "structure_ok": 334,
+    "blocks_ok": 334,
+    "layout_exact": 334,
+    "collapsed_to_trained": 334,
+    "value_and_structure": 334,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n))": 150,
+    "F(F(n, n), n)": 92,
+    "F(F(n, n))": 47,
+    "F(F(n), n)": 45
+   },
+   "call_class": {
+    "ok": 334
+   }
+  },
+  "N1P": {
+   "n": 250,
+   "counts": {
+    "value_correct": 250,
+    "exact": 250,
+    "runs": 250,
+    "well_formed": 250,
+    "value_and_layout": 250
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 250,
+    "structure_ok": 250,
+    "blocks_ok": 250,
+    "layout_exact": 250,
+    "collapsed_to_trained": 250,
+    "value_and_structure": 250,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n)) o F(n)": 101,
+    "F(F(n, n), n) o F(n, n)": 28,
+    "F(F(n), n) o F(n, n)": 23,
+    "F(F(n, n)) o F(n)": 23,
+    "F(F(n), n) o F(n)": 22,
+    "F(F(n)) o F(n, n)": 21,
+    "F(F(n, n)) o F(n, n)": 17,
+    "F(F(n, n), n) o F(n)": 15
+   },
+   "call_class": {
+    "ok": 250
+   }
+  },
+  "N2": {
+   "n": 333,
+   "counts": {
+    "value_correct": 333,
+    "exact": 301,
+    "runs": 333,
+    "well_formed": 301,
+    "value_and_layout": 333
+   },
+   "value_correct": 1.0,
+   "exact": 0.9039039039039038,
+   "runs": 1.0,
+   "well_formed": 0.9039039039039038,
+   "value_and_layout": 1.0,
+   "size_ok": 0.9039039039039038,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 301,
+    "structure_ok": 333,
+    "blocks_ok": 333,
+    "layout_exact": 333,
+    "collapsed_to_trained": 333,
+    "value_and_structure": 333,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 234,
+    "F(n, F(n))": 99
+   },
+   "call_class": {
+    "ok": 333
+   }
+  },
+  "N3": {
+   "n": 250,
+   "counts": {
+    "value_correct": 250,
+    "exact": 250,
+    "runs": 250,
+    "well_formed": 250,
+    "value_and_layout": 250
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 250,
+    "structure_ok": 250,
+    "blocks_ok": 250,
+    "layout_exact": 250,
+    "collapsed_to_trained": 250,
+    "value_and_structure": 250,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(F(n)))": 92,
+    "F(F(F(n, n), n), n)": 33,
+    "F(F(F(n, n), n))": 30,
+    "F(F(F(n), n))": 27,
+    "F(F(F(n)), n)": 20,
+    "F(F(F(n, n)))": 20,
+    "F(F(F(n, n)), n)": 16,
+    "F(F(F(n), n), n)": 12
+   },
+   "call_class": {
+    "ok": 250
+   }
+  },
+  "P": {
+   "n": 333,
+   "counts": {
+    "value_correct": 333,
+    "exact": 312,
+    "runs": 333,
+    "well_formed": 312,
+    "value_and_layout": 333
+   },
+   "value_correct": 1.0,
+   "exact": 0.9369369369369369,
+   "runs": 1.0,
+   "well_formed": 0.9369369369369369,
+   "value_and_layout": 1.0,
+   "size_ok": 0.9369369369369369,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 312,
+    "structure_ok": 333,
+    "blocks_ok": 333,
+    "layout_exact": 333,
+    "collapsed_to_trained": 333,
+    "value_and_structure": 333,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(n)": 160,
+    "F(n, n) o F(n, n)": 87,
+    "F(n) o F(n, n)": 47,
+    "F(n, n) o F(n)": 39
+   },
+   "call_class": {
+    "ok": 333
+   }
+  },
+  "P3": {
+   "n": 250,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 249,
+    "well_formed": 59,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 0.996,
+   "well_formed": 0.236,
+   "value_and_layout": 0.0,
+   "size_ok": 0.236,
+   "structure_ok": 0.972,
+   "blocks_ok": 0.0,
+   "layout_exact": 0.0,
+   "collapsed_to_trained": 0.216,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 59,
+    "structure_ok": 243,
+    "blocks_ok": 0,
+    "layout_exact": 0,
+    "collapsed_to_trained": 54,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(F(n, n) o F(n, n), n)": 25,
+    "F(F(n) o F(n), n)": 15,
+    "F(F(n, n) o F(n), n)": 12,
+    "F(n, n) o F(F(n), n)": 1,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 6,
+    "ok": 243
+   }
+  },
+  "PN1": {
+   "n": 250,
+   "counts": {
+    "value_correct": 250,
+    "exact": 250,
+    "runs": 250,
+    "well_formed": 250,
+    "value_and_layout": 250
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 1.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 250,
+    "structure_ok": 250,
+    "blocks_ok": 250,
+    "layout_exact": 250,
+    "collapsed_to_trained": 250,
+    "value_and_structure": 250,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n) o F(F(n))": 106,
+    "F(n, n) o F(F(n, n), n)": 33,
+    "F(n) o F(F(n, n), n)": 23,
+    "F(n) o F(F(n), n)": 21,
+    "F(n, n) o F(F(n), n)": 18,
+    "F(n, n) o F(F(n))": 17,
+    "F(n, n) o F(F(n, n))": 17,
+    "F(n) o F(F(n, n))": 15
+   },
+   "call_class": {
+    "ok": 250
+   }
+  }
+ },
+ "by_value_sign": {
+  "negative": {
+   "n": 590,
+   "counts": {
+    "value_correct": 509,
+    "exact": 490,
+    "runs": 589,
+    "well_formed": 511,
+    "value_and_layout": 509
+   },
+   "value_correct": 0.8627118644067797,
+   "exact": 0.8305084745762712,
+   "runs": 0.9983050847457627,
+   "well_formed": 0.8661016949152542,
+   "value_and_layout": 0.8627118644067797,
+   "size_ok": 0.8661016949152542,
+   "structure_ok": 0.9915254237288136,
+   "blocks_ok": 0.8627118644067797,
+   "layout_exact": 0.8627118644067797,
+   "collapsed_to_trained": 0.8898305084745762,
+   "value_and_structure": 0.8627118644067797,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 511,
+    "structure_ok": 585,
+    "blocks_ok": 509,
+    "layout_exact": 509,
+    "collapsed_to_trained": 525,
+    "value_and_structure": 509,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 72,
+    "F(n) o F(n)": 45,
+    "F(n, F(n))": 35,
+    "F(n) o F(F(n))": 31,
+    "F(F(n, n), n)": 28,
+    "F(n, n) o F(n, n)": 27,
+    "F(F(F(n)))": 25,
+    "F(F(n)) o F(n)": 23,
+    "F(F(n, n))": 18,
+    "F(n, n) o F(F(n, n), n)": 18,
+    "F(F(n))": 17,
+    "F(n) o F(n, n)": 15,
+    "F(n, n) o F(F(n), n)": 11,
+    "F(F(F(n, n)), n)": 10,
+    "F(F(F(n), n))": 10,
+    "F(n, n) o F(n)": 9,
+    "F(F(F(n)), n)": 9,
+    "F(n) o F(F(n), n)": 9,
+    "F(n) o F(F(n, n), n)": 9,
+    "F(F(n, n), n) o F(n, n)": 8,
+    "F(F(n), n) o F(n)": 8,
+    "F(F(n)) o F(n, n)": 8,
+    "F(F(n), n)": 7,
+    "F(F(F(n, n), n))": 7,
+    "F(F(F(n, n), n), n)": 7,
+    "F(F(n, n)) o F(n)": 7,
+    "F(n, n) o F(F(n, n))": 7,
+    "F(F(n, n) o F(n, n), n)": 6,
+    "F(F(n), n) o F(n, n)": 6,
+    "F(F(F(n, n)))": 5,
+    "F(F(n, n) o F(n), n)": 5,
+    "F(F(n) o F(n), n)": 5,
+    "F(F(n, n)) o F(n, n)": 5,
+    "F(F(F(n), n), n)": 4,
+    "F(n) o F(F(n, n))": 4,
+    "F(n, n) o F(F(n))": 3,
+    "F(F(n, n), n) o F(n)": 2
+   },
+   "call_class": {
+    "call_missing": 1,
+    "target_off": 4,
+    "ok": 585
+   }
+  },
+  "positive": {
+   "n": 1410,
+   "counts": {
+    "value_correct": 1241,
+    "exact": 1171,
+    "runs": 1410,
+    "well_formed": 1209,
+    "value_and_layout": 1241
+   },
+   "value_correct": 0.8801418439716312,
+   "exact": 0.8304964539007093,
+   "runs": 1.0,
+   "well_formed": 0.8574468085106383,
+   "value_and_layout": 0.8801418439716312,
+   "size_ok": 0.8574468085106383,
+   "structure_ok": 0.9985815602836879,
+   "blocks_ok": 0.8801418439716312,
+   "layout_exact": 0.8801418439716312,
+   "collapsed_to_trained": 0.9070921985815603,
+   "value_and_structure": 0.8801418439716312,
+   "value_no_call": 0.0,
+   "structure_counts": {
+    "size_ok": 1209,
+    "structure_ok": 1408,
+    "blocks_ok": 1241,
+    "layout_exact": 1241,
+    "collapsed_to_trained": 1279,
+    "value_and_structure": 1241,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {
+    "F(n, F(n, n))": 162,
+    "F(F(n))": 133,
+    "F(n) o F(n)": 115,
+    "F(F(n)) o F(n)": 78,
+    "F(n) o F(F(n))": 75,
+    "F(F(F(n)))": 67,
+    "F(F(n, n), n)": 64,
+    "F(n, F(n))": 64,
+    "F(n, n) o F(n, n)": 60,
+    "F(F(n), n)": 38,
+    "F(n) o F(n, n)": 32,
+    "F(n, n) o F(n)": 30,
+    "F(F(n, n))": 29,
+    "F(F(F(n, n), n), n)": 26,
+    "F(F(F(n, n), n))": 23,
+    "F(F(n, n), n) o F(n, n)": 20,
+    "F(F(n, n) o F(n, n), n)": 19,
+    "F(F(F(n), n))": 17,
+    "F(F(n), n) o F(n, n)": 17,
+    "F(F(n, n)) o F(n)": 16,
+    "F(F(F(n, n)))": 15,
+    "F(n, n) o F(F(n, n), n)": 15,
+    "F(F(n), n) o F(n)": 14,
+    "F(n) o F(F(n, n), n)": 14,
+    "F(n, n) o F(F(n))": 14,
+    "F(F(n, n), n) o F(n)": 13,
+    "F(F(n)) o F(n, n)": 13,
+    "F(F(n, n)) o F(n, n)": 12,
+    "F(n) o F(F(n), n)": 12,
+    "F(F(F(n)), n)": 11,
+    "F(n) o F(F(n, n))": 11,
+    "F(F(n) o F(n), n)": 10,
+    "F(n, n) o F(F(n, n))": 10,
+    "F(F(F(n), n), n)": 8,
+    "F(n, n) o F(F(n), n)": 8,
+    "F(F(n, n) o F(n), n)": 7,
+    "F(F(F(n, n)), n)": 6,
+    "F(F(n) o F(n))": 1
+   },
+   "call_class": {
+    "target_off": 2,
+    "ok": 1408
+   }
+  }
+ },
+ "size_ok": 0.86,
+ "structure_ok": 0.9965,
+ "blocks_ok": 0.875,
+ "layout_exact": 0.875,
+ "collapsed_to_trained": 0.902,
+ "value_and_structure": 0.875,
+ "value_no_call": 0.0,
+ "structure_counts": {
+  "size_ok": 1720,
+  "structure_ok": 1993,
+  "blocks_ok": 1750,
+  "layout_exact": 1750,
+  "collapsed_to_trained": 1804,
+  "value_and_structure": 1750,
+  "value_no_call": 0
+ },
+ "collapsed_to_trained_names": {
+  "F(n, F(n, n))": 234,
+  "F(n) o F(n)": 160,
+  "F(F(n))": 150,
+  "F(n) o F(F(n))": 106,
+  "F(F(n)) o F(n)": 101,
+  "F(n, F(n))": 99,
+  "F(F(n, n), n)": 92,
+  "F(F(F(n)))": 92,
+  "F(n, n) o F(n, n)": 87,
+  "F(F(n, n))": 47,
+  "F(n) o F(n, n)": 47,
+  "F(F(n), n)": 45,
+  "F(n, n) o F(n)": 39,
+  "F(F(F(n, n), n), n)": 33,
+  "F(n, n) o F(F(n, n), n)": 33,
+  "F(F(F(n, n), n))": 30,
+  "F(F(n, n), n) o F(n, n)": 28,
+  "F(F(F(n), n))": 27,
+  "F(F(n, n) o F(n, n), n)": 25,
+  "F(F(n), n) o F(n, n)": 23,
+  "F(F(n, n)) o F(n)": 23,
+  "F(n) o F(F(n, n), n)": 23,
+  "F(F(n), n) o F(n)": 22,
+  "F(F(n)) o F(n, n)": 21,
+  "F(n) o F(F(n), n)": 21,
+  "F(F(F(n)), n)": 20,
+  "F(F(F(n, n)))": 20,
+  "F(n, n) o F(F(n), n)": 19,
+  "F(F(n, n)) o F(n, n)": 17,
+  "F(n, n) o F(F(n))": 17,
+  "F(n, n) o F(F(n, n))": 17,
+  "F(F(F(n, n)), n)": 16,
+  "F(F(n) o F(n), n)": 15,
+  "F(F(n, n), n) o F(n)": 15,
+  "F(n) o F(F(n, n))": 15,
+  "F(F(F(n), n), n)": 12,
+  "F(F(n, n) o F(n), n)": 12,
+  "F(F(n) o F(n))": 1
+ },
+ "call_class": {
+  "call_missing": 1,
+  "target_off": 6,
+  "ok": 1993
+ },
+ "first_wrong_digit": {
+  "n": 59,
+  "length_differs": 59,
+  "code_identical": 0,
+  "histogram": {
+   "293": 2,
+   "307": 1,
+   "315": 2,
+   "320": 2,
+   "323": 1,
+   "331": 3,
+   "336": 3,
+   "339": 5,
+   "341": 1,
+   "347": 3,
+   "355": 1,
+   "363": 5,
+   "368": 1,
+   "371": 3,
+   "379": 5,
+   "383": 1,
+   "384": 1,
+   "387": 6,
+   "395": 2,
+   "403": 3,
+   "411": 2,
+   "419": 3,
+   "428": 1,
+   "435": 2
+  }
+ },
+ "gen_ms": {
+  "n": 2000,
+  "mean": 25680.1372,
+  "median": 25780.04
+ },
+ "n_missing": 0,
+ "n_extra_pred_ids": 0,
+ "extra_pred_ids": [],
+ "n_duplicate_pred_rows": 0,
+ "n_invalid_pred_rows": 0,
+ "scoring": {
+  "wall_s": 1.9430907879723236,
+  "examples_per_s": 1029.2879840612404,
+  "workers": 20,
+  "timeout_s": 5.0,
+  "n_executed": 2000,
+  "n_distinct_executed": 2000
+ }
+}

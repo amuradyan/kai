@@ -1,0 +1,543 @@
+{
+ "config": {
+  "model": "Qwen/Qwen3-8B",
+  "method": "full",
+  "run_name": "qwen3-8b-full-func-100k-s1",
+  "out": "qwen3-8b-full-func-100k-s1",
+  "data_dir": "func",
+  "train_file": "train_100k.jsonl",
+  "results": "results/runs.jsonl",
+  "lr": 1e-05,
+  "batch": 2,
+  "accum": 32,
+  "epochs": 5.0,
+  "seed": 1,
+  "weight_decay": 0.01,
+  "warmup": 0.03,
+  "clip": 1.0,
+  "param_dtype": "fp32",
+  "lora_rank": 16,
+  "lora_alpha": 16,
+  "lora_dropout": 0.0,
+  "lora_targets": "q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj",
+  "optim": "adamw",
+  "grad_checkpointing": false,
+  "fused": true,
+  "eval_every": 500,
+  "eval_n": 500,
+  "patience": 5,
+  "probe": true,
+  "gen_batch": 64,
+  "max_new_tokens": 1024,
+  "log_every": 10,
+  "device": "auto",
+  "gpu_mem_cap_gib": 0.0,
+  "dry_run": false,
+  "dry_steps": 3,
+  "dry_peak_limit_gib": 165.0
+ },
+ "meta": {
+  "run": "qwen3-8b-full-func-100k-s1",
+  "model": "Qwen/Qwen3-8B",
+  "n_params": 8190735360,
+  "trainable_params": 8190735360,
+  "method": "full",
+  "quantization": null,
+  "lora_rank": null,
+  "lora_alpha": null,
+  "lora_targets": null,
+  "param_dtype": "fp32",
+  "autocast": "bf16",
+  "embeddings_tied": false,
+  "grad_checkpointing": false,
+  "gpu_mem_cap_gib": 0.0,
+  "optim": "adamw",
+  "train_file": "train_100k.jsonl",
+  "train_rows": 99500,
+  "seed": 1,
+  "lr": 1e-05,
+  "batch": 2,
+  "accum": 32,
+  "weight_decay": 0.01,
+  "warmup": 0.03,
+  "clip": 1.0,
+  "max_epochs": 5.0,
+  "steps": 4000,
+  "epochs": 2.5729,
+  "stop_reason": "value_correct 1.0 on two consecutive evaluations",
+  "train_wall_s": 20509.6,
+  "train_only_s": 17101.3,
+  "best_step": 2500,
+  "best_eval_value_correct": 1.0,
+  "wall_to_best_s": 12905.4,
+  "peak_gpu_bytes": 160829250048,
+  "train_peak_gpu_bytes": 160829250048,
+  "eval_peak_gpu_bytes": 124386483712,
+  "tokens_per_s": 7697.5,
+  "evals": [
+   {
+    "step": 500,
+    "wall_s": 2499.5,
+    "value_correct": 0.842,
+    "exact": 0.396,
+    "runs": 0.858,
+    "well_formed": 0.42
+   },
+   {
+    "step": 1000,
+    "wall_s": 5107.7,
+    "value_correct": 0.98,
+    "exact": 0.936,
+    "runs": 0.99,
+    "well_formed": 0.954
+   },
+   {
+    "step": 1500,
+    "wall_s": 7684.6,
+    "value_correct": 0.992,
+    "exact": 0.982,
+    "runs": 0.998,
+    "well_formed": 0.986
+   },
+   {
+    "step": 2000,
+    "wall_s": 10254.5,
+    "value_correct": 0.998,
+    "exact": 0.874,
+    "runs": 0.998,
+    "well_formed": 0.876
+   },
+   {
+    "step": 2500,
+    "wall_s": 12835.1,
+    "value_correct": 1.0,
+    "exact": 0.988,
+    "runs": 1.0,
+    "well_formed": 0.988
+   },
+   {
+    "step": 3000,
+    "wall_s": 15407.9,
+    "value_correct": 0.988,
+    "exact": 0.868,
+    "runs": 0.998,
+    "well_formed": 0.88
+   },
+   {
+    "step": 3500,
+    "wall_s": 17895.4,
+    "value_correct": 1.0,
+    "exact": 0.996,
+    "runs": 1.0,
+    "well_formed": 0.996
+   },
+   {
+    "step": 4000,
+    "wall_s": 20394.0,
+    "value_correct": 1.0,
+    "exact": 0.996,
+    "runs": 1.0,
+    "well_formed": 0.996
+   }
+  ],
+  "probes": [
+   {
+    "step": 500,
+    "split": "probe_new_combinations",
+    "n": 200,
+    "value_correct": 0.0,
+    "exact": 0.0,
+    "runs": 0.7,
+    "well_formed": 0.355,
+    "by_shape": {
+     "N1": {
+      "n": 68,
+      "value_correct": 0.0
+     },
+     "N2": {
+      "n": 66,
+      "value_correct": 0.0
+     },
+     "P": {
+      "n": 66,
+      "value_correct": 0.0
+     }
+    },
+    "by_combo": {
+     "N1:diff": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N1:same": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N2:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "N2:same": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:same": {
+      "n": 33,
+      "value_correct": 0.0
+     }
+    }
+   },
+   {
+    "step": 1000,
+    "split": "probe_new_combinations",
+    "n": 200,
+    "value_correct": 0.0,
+    "exact": 0.0,
+    "runs": 0.97,
+    "well_formed": 0.03,
+    "by_shape": {
+     "N1": {
+      "n": 68,
+      "value_correct": 0.0
+     },
+     "N2": {
+      "n": 66,
+      "value_correct": 0.0
+     },
+     "P": {
+      "n": 66,
+      "value_correct": 0.0
+     }
+    },
+    "by_combo": {
+     "N1:diff": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N1:same": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N2:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "N2:same": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:same": {
+      "n": 33,
+      "value_correct": 0.0
+     }
+    }
+   },
+   {
+    "step": 1500,
+    "split": "probe_new_combinations",
+    "n": 200,
+    "value_correct": 0.0,
+    "exact": 0.0,
+    "runs": 0.98,
+    "well_formed": 0.055,
+    "by_shape": {
+     "N1": {
+      "n": 68,
+      "value_correct": 0.0
+     },
+     "N2": {
+      "n": 66,
+      "value_correct": 0.0
+     },
+     "P": {
+      "n": 66,
+      "value_correct": 0.0
+     }
+    },
+    "by_combo": {
+     "N1:diff": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N1:same": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N2:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "N2:same": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:same": {
+      "n": 33,
+      "value_correct": 0.0
+     }
+    }
+   },
+   {
+    "step": 2000,
+    "split": "probe_new_combinations",
+    "n": 200,
+    "value_correct": 0.0,
+    "exact": 0.0,
+    "runs": 0.98,
+    "well_formed": 0.155,
+    "by_shape": {
+     "N1": {
+      "n": 68,
+      "value_correct": 0.0
+     },
+     "N2": {
+      "n": 66,
+      "value_correct": 0.0
+     },
+     "P": {
+      "n": 66,
+      "value_correct": 0.0
+     }
+    },
+    "by_combo": {
+     "N1:diff": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N1:same": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N2:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "N2:same": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:same": {
+      "n": 33,
+      "value_correct": 0.0
+     }
+    }
+   },
+   {
+    "step": 2500,
+    "split": "probe_new_combinations",
+    "n": 200,
+    "value_correct": 0.0,
+    "exact": 0.0,
+    "runs": 0.98,
+    "well_formed": 0.02,
+    "by_shape": {
+     "N1": {
+      "n": 68,
+      "value_correct": 0.0
+     },
+     "N2": {
+      "n": 66,
+      "value_correct": 0.0
+     },
+     "P": {
+      "n": 66,
+      "value_correct": 0.0
+     }
+    },
+    "by_combo": {
+     "N1:diff": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N1:same": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N2:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "N2:same": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:same": {
+      "n": 33,
+      "value_correct": 0.0
+     }
+    }
+   },
+   {
+    "step": 3000,
+    "split": "probe_new_combinations",
+    "n": 200,
+    "value_correct": 0.0,
+    "exact": 0.0,
+    "runs": 0.985,
+    "well_formed": 0.015,
+    "by_shape": {
+     "N1": {
+      "n": 68,
+      "value_correct": 0.0
+     },
+     "N2": {
+      "n": 66,
+      "value_correct": 0.0
+     },
+     "P": {
+      "n": 66,
+      "value_correct": 0.0
+     }
+    },
+    "by_combo": {
+     "N1:diff": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N1:same": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N2:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "N2:same": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:same": {
+      "n": 33,
+      "value_correct": 0.0
+     }
+    }
+   },
+   {
+    "step": 3500,
+    "split": "probe_new_combinations",
+    "n": 200,
+    "value_correct": 0.0,
+    "exact": 0.0,
+    "runs": 0.99,
+    "well_formed": 0.01,
+    "by_shape": {
+     "N1": {
+      "n": 68,
+      "value_correct": 0.0
+     },
+     "N2": {
+      "n": 66,
+      "value_correct": 0.0
+     },
+     "P": {
+      "n": 66,
+      "value_correct": 0.0
+     }
+    },
+    "by_combo": {
+     "N1:diff": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N1:same": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N2:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "N2:same": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:same": {
+      "n": 33,
+      "value_correct": 0.0
+     }
+    }
+   },
+   {
+    "step": 4000,
+    "split": "probe_new_combinations",
+    "n": 200,
+    "value_correct": 0.0,
+    "exact": 0.0,
+    "runs": 0.985,
+    "well_formed": 0.02,
+    "by_shape": {
+     "N1": {
+      "n": 68,
+      "value_correct": 0.0
+     },
+     "N2": {
+      "n": 66,
+      "value_correct": 0.0
+     },
+     "P": {
+      "n": 66,
+      "value_correct": 0.0
+     }
+    },
+    "by_combo": {
+     "N1:diff": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N1:same": {
+      "n": 34,
+      "value_correct": 0.0
+     },
+     "N2:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "N2:same": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:diff": {
+      "n": 33,
+      "value_correct": 0.0
+     },
+     "P:same": {
+      "n": 33,
+      "value_correct": 0.0
+     }
+    }
+   }
+  ],
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "gpu": "NVIDIA B200",
+  "code_commit": "func@2949930+uncommitted",
+  "checkpoint": "best"
+ }
+}

@@ -1,0 +1,8265 @@
+{
+ "config": {
+  "model": "Qwen/Qwen3-8B",
+  "method": "full",
+  "run_name": "qwen3-8b-full-func2-140k-s1",
+  "out": "qwen3-8b-full-func2-140k-s1",
+  "data_dir": "func2",
+  "train_file": "train_140k.jsonl",
+  "results": "results/runs.jsonl",
+  "lr": 1e-05,
+  "batch": 2,
+  "accum": 32,
+  "epochs": 3.0,
+  "seed": 1,
+  "weight_decay": 0.01,
+  "warmup": 0.03,
+  "clip": 1.0,
+  "param_dtype": "fp32",
+  "lora_rank": 16,
+  "lora_alpha": 16,
+  "lora_dropout": 0.0,
+  "lora_targets": "q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj",
+  "optim": "adamw",
+  "grad_checkpointing": false,
+  "fused": true,
+  "eval_every": 500,
+  "eval_n": 500,
+  "patience": 5,
+  "early_stop": false,
+  "keep": "final",
+  "probe": true,
+  "gen_batch": 64,
+  "max_new_tokens": 1024,
+  "log_every": 10,
+  "device": "auto",
+  "gpu_mem_cap_gib": 0.0,
+  "dry_run": false,
+  "dry_steps": 3,
+  "dry_peak_limit_gib": 165.0
+ },
+ "meta": {
+  "run": "qwen3-8b-full-func2-140k-s1",
+  "model": "Qwen/Qwen3-8B",
+  "n_params": 8190735360,
+  "trainable_params": 8190735360,
+  "method": "full",
+  "quantization": null,
+  "lora_rank": null,
+  "lora_alpha": null,
+  "lora_targets": null,
+  "param_dtype": "fp32",
+  "autocast": "bf16",
+  "embeddings_tied": false,
+  "grad_checkpointing": false,
+  "gpu_mem_cap_gib": 0.0,
+  "optim": "adamw",
+  "train_file": "train_140k.jsonl",
+  "train_rows": 139500,
+  "seed": 1,
+  "lr": 1e-05,
+  "batch": 2,
+  "accum": 32,
+  "weight_decay": 0.01,
+  "warmup": 0.03,
+  "clip": 1.0,
+  "max_epochs": 3.0,
+  "steps": 6539,
+  "epochs": 3.0,
+  "stop_reason": "all steps done",
+  "train_wall_s": 33609.5,
+  "train_only_s": 27667.6,
+  "best_step": 1500,
+  "best_eval_value_correct": 1.0,
+  "wall_to_best_s": 7572.3,
+  "peak_gpu_bytes": 160927734272,
+  "train_peak_gpu_bytes": 160927734272,
+  "eval_peak_gpu_bytes": 128986228736,
+  "tokens_per_s": 8647.8,
+  "evals": [
+   {
+    "step": 500,
+    "wall_s": 2476.8,
+    "value_correct": 0.932,
+    "exact": 0.75,
+    "runs": 0.992,
+    "well_formed": 0.794
+   },
+   {
+    "step": 1000,
+    "wall_s": 5040.0,
+    "value_correct": 0.998,
+    "exact": 0.964,
+    "runs": 0.998,
+    "well_formed": 0.964
+   },
+   {
+    "step": 1500,
+    "wall_s": 7572.3,
+    "value_correct": 1.0,
+    "exact": 0.942,
+    "runs": 1.0,
+    "well_formed": 0.942
+   },
+   {
+    "step": 2000,
+    "wall_s": 10110.6,
+    "value_correct": 0.972,
+    "exact": 0.954,
+    "runs": 0.998,
+    "well_formed": 0.98
+   },
+   {
+    "step": 2500,
+    "wall_s": 12653.0,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 3000,
+    "wall_s": 15200.2,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 3500,
+    "wall_s": 17730.8,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 4000,
+    "wall_s": 20264.1,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 4500,
+    "wall_s": 22783.0,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 5000,
+    "wall_s": 25310.1,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 5500,
+    "wall_s": 27827.3,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 6000,
+    "wall_s": 30347.8,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 6500,
+    "wall_s": 32865.9,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   },
+   {
+    "step": 6539,
+    "wall_s": 33449.0,
+    "value_correct": 1.0,
+    "exact": 1.0,
+    "runs": 1.0,
+    "well_formed": 1.0
+   }
+  ],
+  "probes": [
+   {
+    "step": 500,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 0.8944444444444445,
+    "exact": 0.6611111111111111,
+    "runs": 0.9944444444444445,
+    "well_formed": 0.7277777777777777,
+    "layout_exact": 0.95,
+    "blocks_ok": 0.95,
+    "structure_ok": 0.8888888888888888,
+    "collapsed_to_trained": 0.016666666666666666,
+    "value_and_layout": 0.8944444444444445,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 0.9452054794520548,
+      "layout_exact": 0.9726027397260274,
+      "value_and_layout": 0.9452054794520548
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 0.8369565217391305,
+      "layout_exact": 0.9239130434782609,
+      "value_and_layout": 0.8369565217391305
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.6666666666666666
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.6666666666666666
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.6666666666666666
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 0.3333333333333333,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.3333333333333333
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 0.3333333333333333,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.3333333333333333
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.6666666666666666
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 0.3333333333333333,
+      "layout_exact": 0.3333333333333333,
+      "value_and_layout": 0.3333333333333333
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.6666666666666666
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 0.3333333333333333,
+      "layout_exact": 0.3333333333333333,
+      "value_and_layout": 0.3333333333333333
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.6666666666666666
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 500,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.66,
+    "exact": 0.36,
+    "runs": 0.99,
+    "well_formed": 0.48,
+    "layout_exact": 0.74,
+    "blocks_ok": 0.74,
+    "structure_ok": 0.73,
+    "collapsed_to_trained": 0.08,
+    "value_and_layout": 0.66,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 0.8333333333333334,
+      "layout_exact": 0.8333333333333334,
+      "value_and_layout": 0.8333333333333334
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.5,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.5
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7307692307692307,
+      "layout_exact": 0.7692307692307693,
+      "value_and_layout": 0.7307692307692307
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.5
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.25
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.5
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     }
+    }
+   },
+   {
+    "step": 1000,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 0.9888888888888889,
+    "exact": 0.9222222222222223,
+    "runs": 1.0,
+    "well_formed": 0.9333333333333333,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 0.9888888888888889,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 0.9888888888888889,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 0.9782608695652174,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.9782608695652174
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 0.3333333333333333,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.3333333333333333
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 1000,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.74,
+    "exact": 0.62,
+    "runs": 1.0,
+    "well_formed": 0.7,
+    "layout_exact": 0.76,
+    "blocks_ok": 0.76,
+    "structure_ok": 0.84,
+    "collapsed_to_trained": 0.09,
+    "value_and_layout": 0.74,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.6111111111111112,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.6111111111111112
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7692307692307693,
+      "layout_exact": 0.7692307692307693,
+      "value_and_layout": 0.7692307692307693
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     }
+    }
+   },
+   {
+    "step": 1500,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 0.9888888888888889,
+    "exact": 0.8888888888888888,
+    "runs": 1.0,
+    "well_formed": 0.9,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 0.9888888888888889,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 0.9888888888888889,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 0.9782608695652174,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.9782608695652174
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.6666666666666666
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 1500,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.8,
+    "exact": 0.61,
+    "runs": 1.0,
+    "well_formed": 0.68,
+    "layout_exact": 0.8,
+    "blocks_ok": 0.8,
+    "structure_ok": 0.88,
+    "collapsed_to_trained": 0.06,
+    "value_and_layout": 0.8,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.6666666666666666
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.8461538461538461,
+      "layout_exact": 0.8461538461538461,
+      "value_and_layout": 0.8461538461538461
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     }
+    }
+   },
+   {
+    "step": 2000,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 0.95,
+    "exact": 0.9111111111111111,
+    "runs": 0.9888888888888889,
+    "well_formed": 0.9333333333333333,
+    "layout_exact": 0.95,
+    "blocks_ok": 0.95,
+    "structure_ok": 0.9722222222222222,
+    "collapsed_to_trained": 0.011111111111111112,
+    "value_and_layout": 0.95,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 0.9178082191780822,
+      "layout_exact": 0.9178082191780822,
+      "value_and_layout": 0.9178082191780822
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 0.967391304347826,
+      "layout_exact": 0.967391304347826,
+      "value_and_layout": 0.967391304347826
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.6666666666666666
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.6666666666666666
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.6666666666666666
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 2000,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.76,
+    "exact": 0.66,
+    "runs": 0.99,
+    "well_formed": 0.69,
+    "layout_exact": 0.76,
+    "blocks_ok": 0.76,
+    "structure_ok": 0.87,
+    "collapsed_to_trained": 0.09,
+    "value_and_layout": 0.76,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.5833333333333334,
+      "layout_exact": 0.5833333333333334,
+      "value_and_layout": 0.5833333333333334
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.8269230769230769,
+      "layout_exact": 0.8269230769230769,
+      "value_and_layout": 0.8269230769230769
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     }
+    }
+   },
+   {
+    "step": 2500,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 0.9833333333333333,
+    "exact": 0.9555555555555556,
+    "runs": 1.0,
+    "well_formed": 0.9666666666666667,
+    "layout_exact": 0.9888888888888889,
+    "blocks_ok": 0.9888888888888889,
+    "structure_ok": 0.9944444444444445,
+    "collapsed_to_trained": 0.005555555555555556,
+    "value_and_layout": 0.9833333333333333,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 0.9863013698630136,
+      "layout_exact": 0.9863013698630136,
+      "value_and_layout": 0.9863013698630136
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 0.9782608695652174,
+      "layout_exact": 0.9891304347826086,
+      "value_and_layout": 0.9782608695652174
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.6666666666666666
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.6666666666666666
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 0.6666666666666666,
+      "layout_exact": 0.6666666666666666,
+      "value_and_layout": 0.6666666666666666
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 2500,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.76,
+    "exact": 0.7,
+    "runs": 0.97,
+    "well_formed": 0.75,
+    "layout_exact": 0.76,
+    "blocks_ok": 0.76,
+    "structure_ok": 0.83,
+    "collapsed_to_trained": 0.05,
+    "value_and_layout": 0.76,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.6388888888888888,
+      "layout_exact": 0.6388888888888888,
+      "value_and_layout": 0.6388888888888888
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.7884615384615384,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     }
+    }
+   },
+   {
+    "step": 3000,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9722222222222222,
+    "runs": 1.0,
+    "well_formed": 0.9722222222222222,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 3000,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.8,
+    "exact": 0.7,
+    "runs": 1.0,
+    "well_formed": 0.78,
+    "layout_exact": 0.82,
+    "blocks_ok": 0.82,
+    "structure_ok": 0.89,
+    "collapsed_to_trained": 0.07,
+    "value_and_layout": 0.79,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.75,
+      "layout_exact": 0.7222222222222222,
+      "value_and_layout": 0.7222222222222222
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.8461538461538461,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     }
+    }
+   },
+   {
+    "step": 3500,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9833333333333333,
+    "runs": 1.0,
+    "well_formed": 0.9833333333333333,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 3500,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.83,
+    "exact": 0.76,
+    "runs": 1.0,
+    "well_formed": 0.82,
+    "layout_exact": 0.84,
+    "blocks_ok": 0.84,
+    "structure_ok": 0.91,
+    "collapsed_to_trained": 0.08,
+    "value_and_layout": 0.82,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.7777777777777778,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.75
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.8269230769230769,
+      "layout_exact": 0.8653846153846154,
+      "value_and_layout": 0.8269230769230769
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.5
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     }
+    }
+   },
+   {
+    "step": 4000,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9722222222222222,
+    "runs": 1.0,
+    "well_formed": 0.9722222222222222,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 4000,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.78,
+    "exact": 0.75,
+    "runs": 1.0,
+    "well_formed": 0.81,
+    "layout_exact": 0.81,
+    "blocks_ok": 0.81,
+    "structure_ok": 0.87,
+    "collapsed_to_trained": 0.09,
+    "value_and_layout": 0.78,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.6944444444444444,
+      "layout_exact": 0.7222222222222222,
+      "value_and_layout": 0.6944444444444444
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.8269230769230769,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     }
+    }
+   },
+   {
+    "step": 4500,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9722222222222222,
+    "runs": 1.0,
+    "well_formed": 0.9722222222222222,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 4500,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.78,
+    "exact": 0.74,
+    "runs": 1.0,
+    "well_formed": 0.82,
+    "layout_exact": 0.81,
+    "blocks_ok": 0.81,
+    "structure_ok": 0.88,
+    "collapsed_to_trained": 0.08,
+    "value_and_layout": 0.78,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.6944444444444444,
+      "layout_exact": 0.7222222222222222,
+      "value_and_layout": 0.6944444444444444
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.8269230769230769,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     }
+    }
+   },
+   {
+    "step": 5000,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9722222222222222,
+    "runs": 1.0,
+    "well_formed": 0.9722222222222222,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 5000,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.79,
+    "exact": 0.74,
+    "runs": 1.0,
+    "well_formed": 0.81,
+    "layout_exact": 0.82,
+    "blocks_ok": 0.82,
+    "structure_ok": 0.88,
+    "collapsed_to_trained": 0.08,
+    "value_and_layout": 0.79,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.7222222222222222,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.7222222222222222
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.8269230769230769,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     }
+    }
+   },
+   {
+    "step": 5500,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9722222222222222,
+    "runs": 1.0,
+    "well_formed": 0.9722222222222222,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 5500,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.79,
+    "exact": 0.74,
+    "runs": 1.0,
+    "well_formed": 0.83,
+    "layout_exact": 0.83,
+    "blocks_ok": 0.83,
+    "structure_ok": 0.88,
+    "collapsed_to_trained": 0.07,
+    "value_and_layout": 0.79,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.7222222222222222,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.7222222222222222
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.8461538461538461,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     }
+    }
+   },
+   {
+    "step": 6000,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9722222222222222,
+    "runs": 1.0,
+    "well_formed": 0.9722222222222222,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 6000,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.79,
+    "exact": 0.74,
+    "runs": 1.0,
+    "well_formed": 0.83,
+    "layout_exact": 0.83,
+    "blocks_ok": 0.83,
+    "structure_ok": 0.88,
+    "collapsed_to_trained": 0.07,
+    "value_and_layout": 0.79,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.7222222222222222,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.7222222222222222
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.8461538461538461,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     }
+    }
+   },
+   {
+    "step": 6500,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9722222222222222,
+    "runs": 1.0,
+    "well_formed": 0.9722222222222222,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 6500,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.79,
+    "exact": 0.74,
+    "runs": 1.0,
+    "well_formed": 0.83,
+    "layout_exact": 0.83,
+    "blocks_ok": 0.83,
+    "structure_ok": 0.88,
+    "collapsed_to_trained": 0.07,
+    "value_and_layout": 0.79,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.7222222222222222,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.7222222222222222
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.8461538461538461,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     }
+    }
+   },
+   {
+    "step": 6539,
+    "split": "probe_new_skeletons",
+    "n": 180,
+    "value_correct": 1.0,
+    "exact": 0.9722222222222222,
+    "runs": 1.0,
+    "well_formed": 0.9722222222222222,
+    "layout_exact": 1.0,
+    "blocks_ok": 1.0,
+    "structure_ok": 1.0,
+    "collapsed_to_trained": 0.0,
+    "value_and_layout": 1.0,
+    "by_shape": {
+     "1": {
+      "n": 15,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "2": {
+      "n": 73,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 92,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    },
+    "by_combo": {
+     "(F(F(n), n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n o n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(F(n, n) o F(n, n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(F(n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n, n o n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(F(n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o n) o F(n o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n o n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n) o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n))) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n)), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n o n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n) o n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n) o n, n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n o n, n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(n)), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n o n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n) o n, n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(F(n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n)) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n), n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n), n) o n": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n o n, n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, F(n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o n, n) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n) o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n)) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n, n), n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n o n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n, n)) o (n o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(F(n), n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o (F(n, n o n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n)), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n))": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(F(n, n), n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n o n, n), n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n) o n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "n o F(F(n, n) o n, n)": {
+      "n": 3,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     }
+    }
+   },
+   {
+    "step": 6539,
+    "split": "probe_beyond",
+    "n": 100,
+    "value_correct": 0.79,
+    "exact": 0.74,
+    "runs": 1.0,
+    "well_formed": 0.83,
+    "layout_exact": 0.83,
+    "blocks_ok": 0.83,
+    "structure_ok": 0.88,
+    "collapsed_to_trained": 0.07,
+    "value_and_layout": 0.79,
+    "by_shape": {
+     "2": {
+      "n": 12,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "3": {
+      "n": 36,
+      "value_correct": 0.7222222222222222,
+      "layout_exact": 0.75,
+      "value_and_layout": 0.7222222222222222
+     },
+     "4": {
+      "n": 52,
+      "value_correct": 0.7884615384615384,
+      "layout_exact": 0.8461538461538461,
+      "value_and_layout": 0.7884615384615384
+     }
+    },
+    "by_combo": {
+     "(F(n) o n) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "(n o F(n)) o F(F(n))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n))))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.0,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(F(n), n), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.25
+     },
+     "F(F(F(n), F(n, n)))": {
+      "n": 4,
+      "value_correct": 0.0,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.0
+     },
+     "F(F(F(n), F(n, n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n), n), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, F(n)), n), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n)), F(n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(F(n, n), F(n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n), n o n) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n o n, n), F(n o n))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n)) o F(n o n, n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n), F(n o n, n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n), n)), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, F(F(n, n))), n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(F(n, n), F(F(n, n)))": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n o F(n, n)) o F(n, n)": {
+      "n": 4,
+      "value_correct": 0.25,
+      "layout_exact": 0.25,
+      "value_and_layout": 0.25
+     },
+     "F(n o n) o F(n o n)": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(F(n o n) o n, n))": {
+      "n": 4,
+      "value_correct": 0.75,
+      "layout_exact": 1.0,
+      "value_and_layout": 0.75
+     },
+     "F(n, F(F(n o n, n), n)) o n": {
+      "n": 4,
+      "value_correct": 1.0,
+      "layout_exact": 1.0,
+      "value_and_layout": 1.0
+     },
+     "F(n, F(n o n, n)) o F(n)": {
+      "n": 4,
+      "value_correct": 0.5,
+      "layout_exact": 0.5,
+      "value_and_layout": 0.5
+     }
+    }
+   }
+  ],
+  "torch": "2.15.0+cu132",
+  "transformers": "5.26.0",
+  "gpu": "NVIDIA B200",
+  "code_commit": "a5189356eb7b1f8c75c14bda6f2494b6339a64f1 + uncommitted func2 changes, code tar sha256 7ba6738826623059",
+  "checkpoint": "final"
+ }
+}

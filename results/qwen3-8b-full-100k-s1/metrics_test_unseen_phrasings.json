@@ -1,0 +1,122 @@
+{
+ "n": 2000,
+ "well_formed": 0.9995,
+ "runs": 1.0,
+ "value_correct": 0.737,
+ "exact": 0.737,
+ "code_exact": 0.737,
+ "counts": {
+  "well_formed": 1999,
+  "runs": 2000,
+  "value_correct": 1474,
+  "exact": 1474,
+  "code_exact": 1474
+ },
+ "n_no_failure": 1474,
+ "failures": {
+  "wrong_value": 525,
+  "size_field": 1
+ },
+ "by_digits": {
+  "1": {
+   "n": 1,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "code_exact": 0.0
+  },
+  "2": {
+   "n": 9,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.5555555555555556,
+   "exact": 0.5555555555555556,
+   "code_exact": 0.5555555555555556
+  },
+  "3": {
+   "n": 90,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.6222222222222222,
+   "exact": 0.6222222222222222,
+   "code_exact": 0.6222222222222222
+  },
+  "4": {
+   "n": 634,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.9810725552050473,
+   "exact": 0.9810725552050473,
+   "code_exact": 0.9810725552050473
+  },
+  "5": {
+   "n": 633,
+   "well_formed": 0.9984202211690363,
+   "runs": 1.0,
+   "value_correct": 0.990521327014218,
+   "exact": 0.990521327014218,
+   "code_exact": 0.990521327014218
+  },
+  "6": {
+   "n": 633,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.25908372827804105,
+   "exact": 0.25908372827804105,
+   "code_exact": 0.25908372827804105
+  }
+ },
+ "by_code_bytes": {
+  "10": {
+   "n": 4,
+   "well_formed": 0.75,
+   "runs": 1.0,
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "code_exact": 0.0
+  },
+  "12": {
+   "n": 187,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.7486631016042781,
+   "exact": 0.7486631016042781,
+   "code_exact": 0.7486631016042781
+  },
+  "14": {
+   "n": 1217,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.9737058340180772,
+   "exact": 0.9737058340180772,
+   "code_exact": 0.9737058340180772
+  },
+  "16": {
+   "n": 592,
+   "well_formed": 1.0,
+   "runs": 1.0,
+   "value_correct": 0.2516891891891892,
+   "exact": 0.2516891891891892,
+   "code_exact": 0.2516891891891892
+  }
+ },
+ "gen_ms": {
+  "n": 2000,
+  "mean": 12632.67902,
+  "median": 12610.1
+ },
+ "n_missing": 0,
+ "n_extra_pred_ids": 0,
+ "extra_pred_ids": [],
+ "n_duplicate_pred_rows": 0,
+ "n_invalid_pred_rows": 0,
+ "scoring": {
+  "wall_s": 0.9510275520005962,
+  "examples_per_s": 2102.9884947000423,
+  "workers": 20,
+  "timeout_s": 5.0,
+  "n_executed": 2000,
+  "n_distinct_executed": 1997
+ }
+}
