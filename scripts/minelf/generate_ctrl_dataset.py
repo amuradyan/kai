@@ -45,7 +45,6 @@ TWIN_RATE = 0.30
 OUT_DEFAULT = D.REPO / "dataset" / "processed" / "ctrl_pilot"
 FUNC2_DIR = D.REPO / "dataset" / "processed" / "func2"
 FUNC2_TRAIN = FUNC2_DIR / "train_140k.jsonl"
-RUN_LOG = D.REPO / "design" / "build" / "pilotgen.run.log"
 NS = uuid.uuid5(uuid.NAMESPACE_URL, "kai-ctrl-pilot")
 
 CMPS = ("<", ">", "<=", ">=", "==", "!=")
@@ -326,7 +325,7 @@ def write_pilot(out, train_rows, tests, info):
         "timings " + ", ".join(f"{k}={v:.1f}s" for k, v in info["timings"].items()),
         f"qemu {info['qemu']}",
     ]
-    RUN_LOG.write_text("\n".join(lines) + "\n")
+    (Path(out) / "run.log").write_text("\n".join(lines) + "\n")
     D.say("\nSummary")
     for name, stats in files.items():
         D.say(f"  {name:24s} {stats['rows']:7,} rows  "

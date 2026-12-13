@@ -132,7 +132,7 @@ python scripts/minelf/score.py --refs dataset/processed/<data>/<test>.jsonl --pr
 
 The results in `results/` were produced by earlier versions of this code, one per run, which
 are not public. On this snapshot:
-- the generators for runs 2 to 5 rebuild every data file byte for byte from the same seeds:
+- the generators for runs 2 to 6 rebuild every data file byte for byte from the same seeds:
 
   | Run | Generation time on a laptop |
   |---|---|
@@ -140,6 +140,7 @@ are not public. On this snapshot:
   | 3 | 1 min |
   | 4 | 5 min |
   | 5 | 7 min |
+  | 6 (pilot) | 20 s |
 
 - the scorer reproduces all 18,448 of run 5's saved verdicts, with no differences.
 
