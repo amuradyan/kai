@@ -25,8 +25,8 @@ first approach (small models, programs compiled from C and hex-dumped) is on the
 | | |
 |---|---|
 | **Works** | Numbers of any length, arithmetic expressions, and programs with functions that call each other in new combinations (run 5). |
-| **In progress** | Branches (`if`/`else`) and loops, with a third of the prompts in plain everyday wording (run 6, a pilot). |
-| **Next** | A full run with branches and loops, then prompting in natural language throughout. |
+| **Learned, pilot** | Branches (`if`/`else`) and counted loops (run 6, fresh pilot): loops 100%, branches 99.5% on new arm combinations, with formal and plain everyday wording. The continued arm, starting from run 5's model, is still running. |
+| **Next** | A full run with branches and loops: more phrasings, including ones that state the "otherwise" case first, and natural wording for every kind of program. |
 
 Run 5's model learned everything it was shown, including all 59 held-out program shapes built
 from trained parts. On those shapes it scored 100% on value and on layout. It stops where a
@@ -76,7 +76,8 @@ file. The wall-clock covers training including evaluations; the final tests come
 | 3 | `qwen3-8b-full-expr-100k-s1` | `+ - *` expressions, nested | 100% on new values and new combinations; 15.7% one level deeper | 1 h 21 min |
 | 4 | `qwen3-8b-full-func-100k-s1` | functions, one call per program | everything trained 100%; two calls composed 0.05% | 5 h 42 min |
 | 5 | `qwen3-8b-full-func2-140k-s1` | functions in up to three calls and four nodes | all 59 held-out shapes 100%; beyond the trained kinds 77.8% | 9 h 20 min |
-| 6 | `ctrl` pilot | branches and loops, formal and natural wording | running | ≈ 5.5 h per arm |
+| 6 | `qwen3-8b-full-ctrlpilot-32k-s1` | branches and loops (pilot, fresh), formal and natural wording | loops 100%; branches 91.4% of flip pairs both right; 0–9% on the one wording that puts the "otherwise" case first; formal retention 100% | 1 h 57 min |
+| 6b | `qwen3-8b-func2-cont-ctrlpilot-32k-s1` | the same pilot, continued from run 5's model | running | |
 
 The full story, with what each run taught us, is in
 [docs/The experiments so far.md](docs/The%20experiments%20so%20far.md). Every number above comes

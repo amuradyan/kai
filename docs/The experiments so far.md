@@ -113,25 +113,58 @@ produce a kind of structure it was never shown:
 
 Details: [notes/The results of the second functions run.md](../notes/The%20results%20of%20the%20second%20functions%20run.md).
 
-## Run 6: branches and loops (in progress)
+## Run 6: branches and loops (pilot)
 
-A pilot of 32,000 rows:
+A pilot of 32,000 rows, 3 fixed epochs, final weights kept:
 - 14,000 replayed from run 5;
 - 12,000 `if`/`else` rows with all six comparisons;
 - 6,000 counted loops.
 
-About 30% of the new programs appear twice, once in formal wording and once in natural wording.
-Two arms run on the same data:
+About 30% of the new programs appear twice, once in formal wording and once in natural
+wording. Two arms run on the same data:
 - **fresh:** starting from Qwen3-8B;
 - **continued:** starting from run 5's model.
 
-Pass criteria, fixed before the run:
-
-| Area | Criterion |
-|---|---|
-| Retention | ≥ 99% |
-| Branches | ≥ 90% of flip pairs both right; no comparison under 80%; boundary values ≥ 85% |
-| Loops | ≥ 90% right value; ≤ 1% of answers that never stop |
-
 The design: [notes/A proposal for branches and loops.md](../notes/A%20proposal%20for%20branches%20and%20loops.md).
 The plan: [notes/The plan for the next run.md](../notes/The%20plan%20for%20the%20next%20run.md).
+
+### Fresh arm
+
+`qwen3-8b-full-ctrlpilot-32k-s1`. Training took 1 h 57 min; with the final tests, the whole job
+took 2 h 39 min. Validation was 96.0% at step 500, 99.8% at step 1,000 and 100% at the end.
+
+| Test | Right, all | Formal | Natural |
+|---|---|---|---|
+| loop values (trip counts 3, 6, 11 never trained) | 100% | 100% | 100% |
+| branches, new arm combinations | 99.49% | 99.5% | 99.4% |
+| branches, flip pairs (one value each side of the test) | 91.85% | 89.5% | 99.7% |
+| branches, boundary (just below, at and above the limit) | 89.87% | 86.8% | 100% |
+| retention (numbers, expressions, functions) | 87.23% | 100% | 44.7% |
+| trained forms of run 5 | 81.03% | 99.7% | 18.9% |
+
+Pass criteria, fixed before the run:
+
+| Criterion | Result | |
+|---|---|---|
+| retention ≥ 99% | 100% on the formal replay rows | pass |
+| loops ≥ 90%, ≤ 1% never stop | 100%, none | pass |
+| flip pairs both right ≥ 90% | 91.4% | pass |
+| boundary triples all right ≥ 85% | 89.6% | pass |
+| no comparison under 80% | `<` 76%, `≥` 76% | **fail** |
+
+**Learned:**
+- **Branches and loops are learned.** Loops reach trip counts never seen in training.
+- **The comparison failure is one wording.** The held-out frame "f(x) is A unless x < 66, in which
+  case B" is the only one that states the "otherwise" case first. The model chooses the right
+  branch instruction, then takes the arms in text order:
+  - It scores 1/52 and 5/54 on pairs, and 0/39 and 2/42 on boundary rows.
+  - In the tests this frame occurs only with `<` and `≥`, which is why only those two comparisons fail.
+  - Every other wording, held-out ones included, scores 98–100% for every comparison.
+  - The natural-wording twins of the same programs score 99.7–100%.
+- **Natural wording does not carry over to untrained kinds.** The pilot trained natural wording
+  only for `if`/`else` and loops. Numbers, expressions and functions in natural wording score
+  45% and 19%, mostly because of a wrong file-size field.
+
+### Continued arm
+
+`qwen3-8b-func2-cont-ctrlpilot-32k-s1`: running.
