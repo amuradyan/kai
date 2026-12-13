@@ -167,4 +167,25 @@ Pass criteria, fixed before the run:
 
 ### Continued arm
 
-`qwen3-8b-func2-cont-ctrlpilot-32k-s1`: running.
+`qwen3-8b-func2-cont-ctrlpilot-32k-s1`: the same data and settings, starting from run 5's final
+weights, with its learned hex-token embeddings kept. Training took 1 h 57 min, the same as the
+fresh arm. Validation was ahead early (99.4% at step 500 against 96.0%) and level from step 1,000.
+
+| Outcome, all 5,330 test requests | Fresh | Continued |
+|---|---:|---:|
+| correct | 89.1% | 88.4% |
+| correct, formal wording | 95.2% | 95.3% |
+| correct, everyday wording | 68.8% | 65.5% |
+| wrong value | 7.8% | 8.0% |
+| wrong structure | 2.8% | 3.0% |
+| does not run | 0.3% | 0.6% |
+| byte-exact | 86.8% | 83.1% |
+
+**Learned:**
+- **Continuing gains nothing on the new skills.** It fails the same "unless" wording (13 of 187
+  right, against 8 of 187 for the fresh arm).
+- **It writes more wrong file-size fields on branches:** 219 right answers that are not
+  byte-exact, against 13.
+- **It does worse on everyday wording of the older kinds:** 86 of 300 on retention, against 134.
+
+The results are the same, so the fresh model is the one to build on.

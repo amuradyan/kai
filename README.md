@@ -82,7 +82,9 @@ python scripts/minelf/outcomes.py --data dataset/processed/ctrl_pilot \
   functions asked in everyday words are often wrong (45% and 17% correct). The next run trains
   everyday wording for every kind of program.
 
-The same pilot, continued from the previous model instead of starting fresh, is running now.
+The same pilot continued from the previous model instead of starting fresh scored the same
+(88.4% correct, 95.3% on formal wording) with more wrong file-size fields, so the fresh model
+stays the one to build on.
 How we got here, run by run: [docs/The experiments so far.md](docs/The%20experiments%20so%20far.md).
 
 ## How it works

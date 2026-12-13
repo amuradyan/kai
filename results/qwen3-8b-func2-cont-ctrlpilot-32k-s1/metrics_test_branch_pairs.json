@@ -1,0 +1,5963 @@
+{
+ "n": 1300,
+ "well_formed": 0.8292307692307692,
+ "runs": 1.0,
+ "value_correct": 0.9215384615384615,
+ "value_and_layout": 0.9215384615384615,
+ "exact": 0.76,
+ "exact_but_size": 0.8730769230769231,
+ "code_exact": 0.8730769230769231,
+ "counts": {
+  "well_formed": 1078,
+  "runs": 1300,
+  "value_correct": 1198,
+  "value_and_layout": 1198,
+  "exact": 988,
+  "exact_but_size": 1135,
+  "code_exact": 1135
+ },
+ "n_no_failure": 1047,
+ "failures": {
+  "size_field": 222,
+  "wrong_value": 31
+ },
+ "by_digits": {
+  "2": {
+   "n": 1299,
+   "well_formed": 0.829869130100077,
+   "runs": 1.0,
+   "value_correct": 0.9214780600461894,
+   "value_and_layout": 0.9214780600461894,
+   "exact": 0.76058506543495,
+   "exact_but_size": 0.8729792147806005,
+   "code_exact": 0.8729792147806005,
+   "size_ok": 0.829869130100077,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9214780600461894,
+   "value_no_call": 0.0,
+   "branches_ok": 0.993841416474211,
+   "flow_ok": 0.8775981524249422,
+   "value_and_flow": 0.8729792147806005,
+   "structure_counts": {
+    "size_ok": 1078,
+    "structure_ok": 1299,
+    "blocks_ok": 1299,
+    "layout_exact": 1299,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 1197,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 1299
+   },
+   "branch_class": {
+    "branch_form": 8,
+    "target_wrong": 76,
+    "ok": 1215
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "3": {
+   "n": 1,
+   "well_formed": 0.0,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.0,
+   "exact_but_size": 1.0,
+   "code_exact": 1.0,
+   "size_ok": 0.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 0,
+    "structure_ok": 1,
+    "blocks_ok": 1,
+    "layout_exact": 1,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 1,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 1
+   },
+   "branch_class": {
+    "ok": 1
+   },
+   "timeout": 0,
+   "no_halt": 0
+  }
+ },
+ "by_code_bytes": {
+  "104": {
+   "n": 22,
+   "well_formed": 0.9545454545454546,
+   "runs": 1.0,
+   "value_correct": 1.0,
+   "value_and_layout": 1.0,
+   "exact": 0.7727272727272727,
+   "exact_but_size": 0.8181818181818182,
+   "code_exact": 0.8181818181818182,
+   "size_ok": 0.9545454545454546,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8181818181818182,
+   "value_and_flow": 0.8181818181818182,
+   "structure_counts": {
+    "size_ok": 21,
+    "structure_ok": 22,
+    "blocks_ok": 22,
+    "layout_exact": 22,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 22,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 22
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 20
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "112": {
+   "n": 56,
+   "well_formed": 0.75,
+   "runs": 1.0,
+   "value_correct": 0.8571428571428571,
+   "value_and_layout": 0.8571428571428571,
+   "exact": 0.6607142857142857,
+   "exact_but_size": 0.7678571428571429,
+   "code_exact": 0.7678571428571429,
+   "size_ok": 0.75,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8571428571428571,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.7678571428571429,
+   "value_and_flow": 0.7678571428571429,
+   "structure_counts": {
+    "size_ok": 42,
+    "structure_ok": 56,
+    "blocks_ok": 56,
+    "layout_exact": 56,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 48,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 56
+   },
+   "branch_class": {
+    "target_wrong": 11,
+    "ok": 45
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "120": {
+   "n": 213,
+   "well_formed": 0.8028169014084507,
+   "runs": 1.0,
+   "value_correct": 0.9154929577464789,
+   "value_and_layout": 0.9154929577464789,
+   "exact": 0.676056338028169,
+   "exact_but_size": 0.8028169014084507,
+   "code_exact": 0.8028169014084507,
+   "size_ok": 0.8028169014084507,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9154929577464789,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.812206572769953,
+   "value_and_flow": 0.8028169014084507,
+   "structure_counts": {
+    "size_ok": 171,
+    "structure_ok": 213,
+    "blocks_ok": 213,
+    "layout_exact": 213,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 195,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 213
+   },
+   "branch_class": {
+    "target_wrong": 11,
+    "ok": 202
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "128": {
+   "n": 369,
+   "well_formed": 0.7560975609756098,
+   "runs": 1.0,
+   "value_correct": 0.9132791327913279,
+   "value_and_layout": 0.9132791327913279,
+   "exact": 0.7127371273712737,
+   "exact_but_size": 0.8699186991869918,
+   "code_exact": 0.8699186991869918,
+   "size_ok": 0.7560975609756098,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9132791327913279,
+   "value_no_call": 0.0,
+   "branches_ok": 0.978319783197832,
+   "flow_ok": 0.8699186991869918,
+   "value_and_flow": 0.8699186991869918,
+   "structure_counts": {
+    "size_ok": 279,
+    "structure_ok": 369,
+    "blocks_ok": 369,
+    "layout_exact": 369,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 337,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 369
+   },
+   "branch_class": {
+    "branch_form": 8,
+    "target_wrong": 28,
+    "ok": 333
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "136": {
+   "n": 240,
+   "well_formed": 0.825,
+   "runs": 1.0,
+   "value_correct": 0.9333333333333333,
+   "value_and_layout": 0.9333333333333333,
+   "exact": 0.7416666666666667,
+   "exact_but_size": 0.875,
+   "code_exact": 0.875,
+   "size_ok": 0.825,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9333333333333333,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.875,
+   "value_and_flow": 0.875,
+   "structure_counts": {
+    "size_ok": 198,
+    "structure_ok": 240,
+    "blocks_ok": 240,
+    "layout_exact": 240,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 224,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 240
+   },
+   "branch_class": {
+    "target_wrong": 16,
+    "ok": 224
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "144": {
+   "n": 187,
+   "well_formed": 0.893048128342246,
+   "runs": 1.0,
+   "value_correct": 0.9251336898395722,
+   "value_and_layout": 0.9251336898395722,
+   "exact": 0.8502673796791443,
+   "exact_but_size": 0.9251336898395722,
+   "code_exact": 0.9251336898395722,
+   "size_ok": 0.893048128342246,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9251336898395722,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.9251336898395722,
+   "value_and_flow": 0.9251336898395722,
+   "structure_counts": {
+    "size_ok": 167,
+    "structure_ok": 187,
+    "blocks_ok": 187,
+    "layout_exact": 187,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 173,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 187
+   },
+   "branch_class": {
+    "target_wrong": 8,
+    "ok": 179
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "152": {
+   "n": 43,
+   "well_formed": 0.7906976744186046,
+   "runs": 1.0,
+   "value_correct": 0.9069767441860465,
+   "value_and_layout": 0.9069767441860465,
+   "exact": 0.7906976744186046,
+   "exact_but_size": 0.9069767441860465,
+   "code_exact": 0.9069767441860465,
+   "size_ok": 0.7906976744186046,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9069767441860465,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 0.9069767441860465,
+   "structure_counts": {
+    "size_ok": 34,
+    "structure_ok": 43,
+    "blocks_ok": 43,
+    "layout_exact": 43,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 39,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 43
+   },
+   "branch_class": {
+    "ok": 43
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "160": {
+   "n": 170,
+   "well_formed": 0.9764705882352941,
+   "runs": 1.0,
+   "value_correct": 0.9411764705882353,
+   "value_and_layout": 0.9411764705882353,
+   "exact": 0.9176470588235294,
+   "exact_but_size": 0.9411764705882353,
+   "code_exact": 0.9411764705882353,
+   "size_ok": 0.9764705882352941,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9411764705882353,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.9411764705882353,
+   "value_and_flow": 0.9411764705882353,
+   "structure_counts": {
+    "size_ok": 166,
+    "structure_ok": 170,
+    "blocks_ok": 170,
+    "layout_exact": 170,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 160,
+    "value_no_call": 0
+   },
+   "call_class": {
+    "ok": 170
+   },
+   "branch_class": {
+    "ok": 170
+   },
+   "timeout": 0,
+   "no_halt": 0
+  }
+ },
+ "by_wording": {
+  "formal": {
+   "n": 1000,
+   "counts": {
+    "value_correct": 898,
+    "exact": 751,
+    "runs": 1000,
+    "well_formed": 782,
+    "value_and_layout": 898
+   },
+   "value_correct": 0.898,
+   "exact": 0.751,
+   "runs": 1.0,
+   "well_formed": 0.782,
+   "value_and_layout": 0.898,
+   "size_ok": 0.782,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.898,
+   "value_no_call": 0.0,
+   "branches_ok": 0.992,
+   "flow_ok": 0.9,
+   "value_and_flow": 0.894,
+   "structure_counts": {
+    "size_ok": 782,
+    "structure_ok": 1000,
+    "blocks_ok": 1000,
+    "layout_exact": 1000,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 898,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 1000
+   },
+   "branch_class": {
+    "branch_form": 8,
+    "target_wrong": 68,
+    "ok": 924
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "natural": {
+   "n": 300,
+   "counts": {
+    "value_correct": 300,
+    "exact": 237,
+    "runs": 300,
+    "well_formed": 296,
+    "value_and_layout": 300
+   },
+   "value_correct": 1.0,
+   "exact": 0.79,
+   "runs": 1.0,
+   "well_formed": 0.9866666666666667,
+   "value_and_layout": 1.0,
+   "size_ok": 0.9866666666666667,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8033333333333333,
+   "value_and_flow": 0.8033333333333333,
+   "structure_counts": {
+    "size_ok": 296,
+    "structure_ok": 300,
+    "blocks_ok": 300,
+    "layout_exact": 300,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 300,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 300
+   },
+   "branch_class": {
+    "target_wrong": 8,
+    "ok": 292
+   },
+   "timeout": 0,
+   "no_halt": 0
+  }
+ },
+ "by_n_calls": {
+  "1": {
+   "n": 1300,
+   "counts": {
+    "value_correct": 1198,
+    "exact": 988,
+    "runs": 1300,
+    "well_formed": 1078,
+    "value_and_layout": 1198
+   },
+   "value_correct": 0.9215384615384615,
+   "exact": 0.76,
+   "runs": 1.0,
+   "well_formed": 0.8292307692307692,
+   "value_and_layout": 0.9215384615384615,
+   "size_ok": 0.8292307692307692,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9215384615384615,
+   "value_no_call": 0.0,
+   "branches_ok": 0.9938461538461538,
+   "flow_ok": 0.8776923076923077,
+   "value_and_flow": 0.8730769230769231,
+   "structure_counts": {
+    "size_ok": 1078,
+    "structure_ok": 1300,
+    "blocks_ok": 1300,
+    "layout_exact": 1300,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 1198,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 1300
+   },
+   "branch_class": {
+    "branch_form": 8,
+    "target_wrong": 76,
+    "ok": 1216
+   },
+   "timeout": 0,
+   "no_halt": 0
+  }
+ },
+ "by_skeleton": {
+  "if:!=:x:literal:(x+1)*2:x*2+3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:(x+1)*2:x-1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:2*x:x*2+3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:2-x:x+2-3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:2-x:x-1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:x*2+3:x+2-3": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:x*2+3:x-1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:x*x:x+x": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:x+1:x*2+3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:x+2-3:x+x": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:x-1:(x+1)*2": {
+   "n": 16,
+   "counts": {
+    "value_correct": 16,
+    "exact": 16,
+    "runs": 16,
+    "well_formed": 16,
+    "value_and_layout": 16
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 16,
+    "structure_ok": 16,
+    "blocks_ok": 16,
+    "layout_exact": 16,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 16,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 16
+   },
+   "branch_class": {
+    "ok": 16
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:literal:x-1:2*x": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 11,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 0.9166666666666666,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.9166666666666666,
+   "value_and_flow": 0.9166666666666666,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:param:(x+y)*2:x*y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:param:(x+y)*2:x+1-y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:param:x*(y+1):x*y": {
+   "n": 14,
+   "counts": {
+    "value_correct": 14,
+    "exact": 14,
+    "runs": 14,
+    "well_formed": 14,
+    "value_and_layout": 14
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 14,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 14,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "ok": 14
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:param:x*(y+1):x+1-y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:param:x+1-y:x*y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:param:x+1-y:x*y+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:param:y-x:(x+y)*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:!=:x:param:y-x:x+1-y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:(x+1)*2:x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 10,
+    "exact": 2,
+    "runs": 12,
+    "well_formed": 8,
+    "value_and_layout": 10
+   },
+   "value_correct": 0.8333333333333334,
+   "exact": 0.16666666666666666,
+   "runs": 1.0,
+   "well_formed": 0.6666666666666666,
+   "value_and_layout": 0.8333333333333334,
+   "size_ok": 0.6666666666666666,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8333333333333334,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.5,
+   "value_and_flow": 0.5,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:2*x:x+1": {
+   "n": 8,
+   "counts": {
+    "value_correct": 4,
+    "exact": 2,
+    "runs": 8,
+    "well_formed": 2,
+    "value_and_layout": 4
+   },
+   "value_correct": 0.5,
+   "exact": 0.25,
+   "runs": 1.0,
+   "well_formed": 0.25,
+   "value_and_layout": 0.5,
+   "size_ok": 0.25,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.5,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.5,
+   "value_and_flow": 0.5,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 4,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:2*x:x+x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 8,
+    "exact": 4,
+    "runs": 12,
+    "well_formed": 4,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.6666666666666666,
+   "exact": 0.3333333333333333,
+   "runs": 1.0,
+   "well_formed": 0.3333333333333333,
+   "value_and_layout": 0.6666666666666666,
+   "size_ok": 0.3333333333333333,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.6666666666666666,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.6666666666666666,
+   "value_and_flow": 0.6666666666666666,
+   "structure_counts": {
+    "size_ok": 4,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "target_wrong": 4,
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:2-x:x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 10,
+    "exact": 0,
+    "runs": 12,
+    "well_formed": 4,
+    "value_and_layout": 10
+   },
+   "value_correct": 0.8333333333333334,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.3333333333333333,
+   "value_and_layout": 0.8333333333333334,
+   "size_ok": 0.3333333333333333,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8333333333333334,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.5,
+   "value_and_flow": 0.5,
+   "structure_counts": {
+    "size_ok": 4,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:x*2+3:x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 10,
+    "exact": 2,
+    "runs": 12,
+    "well_formed": 8,
+    "value_and_layout": 10
+   },
+   "value_correct": 0.8333333333333334,
+   "exact": 0.16666666666666666,
+   "runs": 1.0,
+   "well_formed": 0.6666666666666666,
+   "value_and_layout": 0.8333333333333334,
+   "size_ok": 0.6666666666666666,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8333333333333334,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.5,
+   "value_and_flow": 0.5,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:x*x:x+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 6,
+    "exact": 2,
+    "runs": 10,
+    "well_formed": 2,
+    "value_and_layout": 6
+   },
+   "value_correct": 0.6,
+   "exact": 0.2,
+   "runs": 1.0,
+   "well_formed": 0.2,
+   "value_and_layout": 0.6,
+   "size_ok": 0.2,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.6,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.6,
+   "value_and_flow": 0.6,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 6,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 4,
+    "ok": 6
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:x*x:x+x*2": {
+   "n": 8,
+   "counts": {
+    "value_correct": 0,
+    "exact": 0,
+    "runs": 8,
+    "well_formed": 0,
+    "value_and_layout": 0
+   },
+   "value_correct": 0.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.0,
+   "value_and_layout": 0.0,
+   "size_ok": 0.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.0,
+   "value_and_flow": 0.0,
+   "structure_counts": {
+    "size_ok": 0,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 0,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "target_wrong": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:x+1:x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 10,
+    "exact": 2,
+    "runs": 12,
+    "well_formed": 5,
+    "value_and_layout": 10
+   },
+   "value_correct": 0.8333333333333334,
+   "exact": 0.16666666666666666,
+   "runs": 1.0,
+   "well_formed": 0.4166666666666667,
+   "value_and_layout": 0.8333333333333334,
+   "size_ok": 0.4166666666666667,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8333333333333334,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8333333333333334,
+   "value_and_flow": 0.6666666666666666,
+   "structure_counts": {
+    "size_ok": 5,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:x+1:x+x*2": {
+   "n": 14,
+   "counts": {
+    "value_correct": 12,
+    "exact": 6,
+    "runs": 14,
+    "well_formed": 6,
+    "value_and_layout": 12
+   },
+   "value_correct": 0.8571428571428571,
+   "exact": 0.42857142857142855,
+   "runs": 1.0,
+   "well_formed": 0.42857142857142855,
+   "value_and_layout": 0.8571428571428571,
+   "size_ok": 0.42857142857142855,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8571428571428571,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8571428571428571,
+   "value_and_flow": 0.8571428571428571,
+   "structure_counts": {
+    "size_ok": 6,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:x+2-3:x*x": {
+   "n": 8,
+   "counts": {
+    "value_correct": 6,
+    "exact": 4,
+    "runs": 8,
+    "well_formed": 6,
+    "value_and_layout": 6
+   },
+   "value_correct": 0.75,
+   "exact": 0.5,
+   "runs": 1.0,
+   "well_formed": 0.75,
+   "value_and_layout": 0.75,
+   "size_ok": 0.75,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.75,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.75,
+   "value_and_flow": 0.75,
+   "structure_counts": {
+    "size_ok": 6,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 6,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 6
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:x+2-3:x+1": {
+   "n": 8,
+   "counts": {
+    "value_correct": 6,
+    "exact": 2,
+    "runs": 8,
+    "well_formed": 4,
+    "value_and_layout": 6
+   },
+   "value_correct": 0.75,
+   "exact": 0.25,
+   "runs": 1.0,
+   "well_formed": 0.5,
+   "value_and_layout": 0.75,
+   "size_ok": 0.5,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.75,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.75,
+   "value_and_flow": 0.75,
+   "structure_counts": {
+    "size_ok": 4,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 6,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 6
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:x:literal:x-1:2-x": {
+   "n": 14,
+   "counts": {
+    "value_correct": 12,
+    "exact": 8,
+    "runs": 14,
+    "well_formed": 10,
+    "value_and_layout": 12
+   },
+   "value_correct": 0.8571428571428571,
+   "exact": 0.5714285714285714,
+   "runs": 1.0,
+   "well_formed": 0.7142857142857143,
+   "value_and_layout": 0.8571428571428571,
+   "size_ok": 0.7142857142857143,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8571428571428571,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8571428571428571,
+   "value_and_flow": 0.8571428571428571,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "ok": 14
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:y:literal:(x+y)*2:x+y*2": {
+   "n": 10,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.8,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 0.8,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:y:literal:x*(y+1):x+y+1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 10
+   },
+   "value_correct": 0.8333333333333334,
+   "exact": 0.8333333333333334,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 0.8333333333333334,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8333333333333334,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8333333333333334,
+   "value_and_flow": 0.8333333333333334,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:y:literal:x*2+y:x-(y+1)": {
+   "n": 10,
+   "counts": {
+    "value_correct": 8,
+    "exact": 6,
+    "runs": 10,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.8,
+   "exact": 0.6,
+   "runs": 1.0,
+   "well_formed": 0.8,
+   "value_and_layout": 0.8,
+   "size_ok": 0.8,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:y:literal:x+1-y:x+y+1": {
+   "n": 8,
+   "counts": {
+    "value_correct": 4,
+    "exact": 4,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 4
+   },
+   "value_correct": 0.5,
+   "exact": 0.5,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 0.5,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.5,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.5,
+   "value_and_flow": 0.5,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 4,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:y:literal:x+y+1:x-(y+1)": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:y:literal:x-(y+1):x*(y+1)": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 10,
+    "runs": 12,
+    "well_formed": 10,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 0.8333333333333334,
+   "runs": 1.0,
+   "well_formed": 0.8333333333333334,
+   "value_and_layout": 1.0,
+   "size_ok": 0.8333333333333334,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:y:literal:x-y:x-(y+1)": {
+   "n": 10,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.8,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 0.8,
+   "value_and_layout": 0.8,
+   "size_ok": 0.8,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<:y:literal:y-x:x+y*2": {
+   "n": 10,
+   "counts": {
+    "value_correct": 6,
+    "exact": 4,
+    "runs": 10,
+    "well_formed": 8,
+    "value_and_layout": 6
+   },
+   "value_correct": 0.6,
+   "exact": 0.4,
+   "runs": 1.0,
+   "well_formed": 0.8,
+   "value_and_layout": 0.6,
+   "size_ok": 0.8,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.6,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.6,
+   "value_and_flow": 0.6,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 6,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 4,
+    "ok": 6
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:2*x:2-x": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x*2+y:x+y+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x*2:x+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 1,
+    "ok": 9
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x*2:x+x*2": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x*3+1:x*x": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x*3+1:x+1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x*x:x*2": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x*y+1:x-(y+1)": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x*y:x-(y+1)": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+1:2-x": {
+   "n": 14,
+   "counts": {
+    "value_correct": 14,
+    "exact": 14,
+    "runs": 14,
+    "well_formed": 14,
+    "value_and_layout": 14
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 14,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 14,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "ok": 14
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+2-3:x*2": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+x*2:x*x": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+x*2:x+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+x:x+1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 11,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 0.9166666666666666,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.9166666666666666,
+   "value_and_flow": 0.9166666666666666,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "target_wrong": 1,
+    "ok": 11
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+x:x+x*2": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+y*2:x-(y+1)": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+y+1:x+y*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x+y:x-(y+1)": {
+   "n": 14,
+   "counts": {
+    "value_correct": 14,
+    "exact": 14,
+    "runs": 14,
+    "well_formed": 14,
+    "value_and_layout": 14
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 14,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 14,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "ok": 14
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x-(y+1):x+y+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:<=:x:literal:x-y:x+y*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:(x+1)*2:x*x": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:(x+1)*2:x+1": {
+   "n": 14,
+   "counts": {
+    "value_correct": 14,
+    "exact": 14,
+    "runs": 14,
+    "well_formed": 14,
+    "value_and_layout": 14
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 14,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 14,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "ok": 14
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:(x+y)*2:x-(y+1)": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:2-x:x+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:2-x:x+x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x*(y+1):x-(y+1)": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x*2+3:x+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x*2+3:x+x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 10,
+    "runs": 12,
+    "well_formed": 10,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 0.8333333333333334,
+   "runs": 1.0,
+   "well_formed": 0.8333333333333334,
+   "value_and_layout": 1.0,
+   "size_ok": 0.8333333333333334,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x*2:2-x": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x*3+1:x*2": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x*y+1:x+y+1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x*y:x+y*2": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x+1-y:x*(y+1)": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x+x*2:x*2": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x+x:x*x": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 9,
+    "runs": 12,
+    "well_formed": 11,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 0.75,
+   "runs": 1.0,
+   "well_formed": 0.9166666666666666,
+   "value_and_layout": 1.0,
+   "size_ok": 0.9166666666666666,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8333333333333334,
+   "value_and_flow": 0.8333333333333334,
+   "structure_counts": {
+    "size_ok": 11,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x+y*2:x+y+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x+y:x+y*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x-1:x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 10,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 0.8333333333333334,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8333333333333334,
+   "value_and_flow": 0.8333333333333334,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:x-1:x+x*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:==:x:literal:y-x:x-(y+1)": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:2*x:x+2-3": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:2*x:x-1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x*2:x*2+3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x*3+1:x+x": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.8,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x*x:x+2-3": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x*x:x-1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x+1:2*x": {
+   "n": 14,
+   "counts": {
+    "value_correct": 14,
+    "exact": 11,
+    "runs": 14,
+    "well_formed": 14,
+    "value_and_layout": 14
+   },
+   "value_correct": 1.0,
+   "exact": 0.7857142857142857,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.7857142857142857,
+   "value_and_flow": 0.7857142857142857,
+   "structure_counts": {
+    "size_ok": 14,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 14,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "ok": 14
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x+1:x+2-3": {
+   "n": 16,
+   "counts": {
+    "value_correct": 16,
+    "exact": 16,
+    "runs": 16,
+    "well_formed": 16,
+    "value_and_layout": 16
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 16,
+    "structure_ok": 16,
+    "blocks_ok": 16,
+    "layout_exact": 16,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 16,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 16
+   },
+   "branch_class": {
+    "ok": 16
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x+2-3:x*2": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x+2-3:x*2+3": {
+   "n": 14,
+   "counts": {
+    "value_correct": 14,
+    "exact": 14,
+    "runs": 14,
+    "well_formed": 14,
+    "value_and_layout": 14
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 14,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 14,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "ok": 14
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x+x*2:x+x": {
+   "n": 14,
+   "counts": {
+    "value_correct": 14,
+    "exact": 8,
+    "runs": 14,
+    "well_formed": 14,
+    "value_and_layout": 14
+   },
+   "value_correct": 1.0,
+   "exact": 0.5714285714285714,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.5714285714285714,
+   "value_and_flow": 0.5714285714285714,
+   "structure_counts": {
+    "size_ok": 14,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 14,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "ok": 14
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:literal:x+x:x*2+3": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 8,
+    "runs": 8,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:param:x*2+y:x*y": {
+   "n": 8,
+   "counts": {
+    "value_correct": 8,
+    "exact": 7,
+    "runs": 8,
+    "well_formed": 7,
+    "value_and_layout": 8
+   },
+   "value_correct": 1.0,
+   "exact": 0.875,
+   "runs": 1.0,
+   "well_formed": 0.875,
+   "value_and_layout": 1.0,
+   "size_ok": 0.875,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 7,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:param:x*2+y:x+1-y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 9,
+    "runs": 10,
+    "well_formed": 9,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.9,
+   "runs": 1.0,
+   "well_formed": 0.9,
+   "value_and_layout": 1.0,
+   "size_ok": 0.9,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 9,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:param:x+y+1:x*y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:param:x+y+1:x+1-y": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:param:x-(y+1):x*y": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:param:x-(y+1):x*y+1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 10,
+    "runs": 10,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:param:x-y:(x+y)*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>:x:param:x-y:x+1-y": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 12,
+    "runs": 12,
+    "well_formed": 12,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 12,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:(x+1)*2:x+x": {
+   "n": 8,
+   "counts": {
+    "value_correct": 6,
+    "exact": 0,
+    "runs": 8,
+    "well_formed": 0,
+    "value_and_layout": 6
+   },
+   "value_correct": 0.75,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.0,
+   "value_and_layout": 0.75,
+   "size_ok": 0.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.75,
+   "value_no_call": 0.0,
+   "branches_ok": 0.75,
+   "flow_ok": 0.5,
+   "value_and_flow": 0.5,
+   "structure_counts": {
+    "size_ok": 0,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 6,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "branch_form": 2,
+    "target_wrong": 2,
+    "ok": 4
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:2-x:x*2+3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 2,
+    "runs": 10,
+    "well_formed": 2,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.2,
+   "runs": 1.0,
+   "well_formed": 0.2,
+   "value_and_layout": 1.0,
+   "size_ok": 0.2,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x*2+3:x+x": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 0,
+    "runs": 12,
+    "well_formed": 4,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.3333333333333333,
+   "value_and_layout": 1.0,
+   "size_ok": 0.3333333333333333,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.6666666666666666,
+   "value_and_flow": 0.6666666666666666,
+   "structure_counts": {
+    "size_ok": 4,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x*2:x+2-3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 8,
+    "exact": 0,
+    "runs": 10,
+    "well_formed": 2,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.8,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.2,
+   "value_and_layout": 0.8,
+   "size_ok": 0.2,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.6,
+   "value_and_flow": 0.6,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x*2:x-1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 12,
+    "exact": 2,
+    "runs": 12,
+    "well_formed": 6,
+    "value_and_layout": 12
+   },
+   "value_correct": 1.0,
+   "exact": 0.16666666666666666,
+   "runs": 1.0,
+   "well_formed": 0.5,
+   "value_and_layout": 1.0,
+   "size_ok": 0.5,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.6666666666666666,
+   "value_and_flow": 0.6666666666666666,
+   "structure_counts": {
+    "size_ok": 6,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x*3+1:x*2+3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 6,
+    "exact": 2,
+    "runs": 10,
+    "well_formed": 2,
+    "value_and_layout": 6
+   },
+   "value_correct": 0.6,
+   "exact": 0.2,
+   "runs": 1.0,
+   "well_formed": 0.2,
+   "value_and_layout": 0.6,
+   "size_ok": 0.2,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.6,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 0.6,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 6,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x*3+1:x-1": {
+   "n": 10,
+   "counts": {
+    "value_correct": 4,
+    "exact": 2,
+    "runs": 10,
+    "well_formed": 2,
+    "value_and_layout": 4
+   },
+   "value_correct": 0.4,
+   "exact": 0.2,
+   "runs": 1.0,
+   "well_formed": 0.2,
+   "value_and_layout": 0.4,
+   "size_ok": 0.2,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.4,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.4,
+   "value_and_flow": 0.4,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 4,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 6,
+    "ok": 4
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x+x*2:x*2+3": {
+   "n": 10,
+   "counts": {
+    "value_correct": 8,
+    "exact": 2,
+    "runs": 10,
+    "well_formed": 4,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.8,
+   "exact": 0.2,
+   "runs": 1.0,
+   "well_formed": 0.4,
+   "value_and_layout": 0.8,
+   "size_ok": 0.4,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 4,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x+x*2:x-1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 8,
+    "exact": 6,
+    "runs": 12,
+    "well_formed": 8,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.6666666666666666,
+   "exact": 0.5,
+   "runs": 1.0,
+   "well_formed": 0.6666666666666666,
+   "value_and_layout": 0.6666666666666666,
+   "size_ok": 0.6666666666666666,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.6666666666666666,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.6666666666666666,
+   "value_and_flow": 0.6666666666666666,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "target_wrong": 4,
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x+x:x+2-3": {
+   "n": 8,
+   "counts": {
+    "value_correct": 6,
+    "exact": 0,
+    "runs": 8,
+    "well_formed": 0,
+    "value_and_layout": 6
+   },
+   "value_correct": 0.75,
+   "exact": 0.0,
+   "runs": 1.0,
+   "well_formed": 0.0,
+   "value_and_layout": 0.75,
+   "size_ok": 0.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.75,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.75,
+   "value_and_flow": 0.75,
+   "structure_counts": {
+    "size_ok": 0,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 6,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 6
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x+x:x-1": {
+   "n": 12,
+   "counts": {
+    "value_correct": 8,
+    "exact": 4,
+    "runs": 12,
+    "well_formed": 6,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.6666666666666666,
+   "exact": 0.3333333333333333,
+   "runs": 1.0,
+   "well_formed": 0.5,
+   "value_and_layout": 0.6666666666666666,
+   "size_ok": 0.5,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.6666666666666666,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.5,
+   "value_and_flow": 0.5,
+   "structure_counts": {
+    "size_ok": 6,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "target_wrong": 6,
+    "ok": 6
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:x:literal:x-1:x*2+3": {
+   "n": 14,
+   "counts": {
+    "value_correct": 12,
+    "exact": 8,
+    "runs": 14,
+    "well_formed": 8,
+    "value_and_layout": 12
+   },
+   "value_correct": 0.8571428571428571,
+   "exact": 0.5714285714285714,
+   "runs": 1.0,
+   "well_formed": 0.5714285714285714,
+   "value_and_layout": 0.8571428571428571,
+   "size_ok": 0.5714285714285714,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8571428571428571,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8571428571428571,
+   "value_and_flow": 0.8571428571428571,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 14,
+    "blocks_ok": 14,
+    "layout_exact": 14,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 14
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:y:param:x*y+1:x*y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 10,
+    "exact": 4,
+    "runs": 10,
+    "well_formed": 4,
+    "value_and_layout": 10
+   },
+   "value_correct": 1.0,
+   "exact": 0.4,
+   "runs": 1.0,
+   "well_formed": 0.4,
+   "value_and_layout": 1.0,
+   "size_ok": 0.4,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 4,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:y:param:x*y+1:x+1-y": {
+   "n": 12,
+   "counts": {
+    "value_correct": 10,
+    "exact": 8,
+    "runs": 12,
+    "well_formed": 10,
+    "value_and_layout": 10
+   },
+   "value_correct": 0.8333333333333334,
+   "exact": 0.6666666666666666,
+   "runs": 1.0,
+   "well_formed": 0.8333333333333334,
+   "value_and_layout": 0.8333333333333334,
+   "size_ok": 0.8333333333333334,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8333333333333334,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8333333333333334,
+   "value_and_flow": 0.8333333333333334,
+   "structure_counts": {
+    "size_ok": 10,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 10,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:y:param:x*y:(x+y)*2": {
+   "n": 12,
+   "counts": {
+    "value_correct": 8,
+    "exact": 4,
+    "runs": 12,
+    "well_formed": 4,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.6666666666666666,
+   "exact": 0.3333333333333333,
+   "runs": 1.0,
+   "well_formed": 0.3333333333333333,
+   "value_and_layout": 0.6666666666666666,
+   "size_ok": 0.3333333333333333,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.6666666666666666,
+   "value_no_call": 0.0,
+   "branches_ok": 0.8333333333333334,
+   "flow_ok": 0.6666666666666666,
+   "value_and_flow": 0.6666666666666666,
+   "structure_counts": {
+    "size_ok": 4,
+    "structure_ok": 12,
+    "blocks_ok": 12,
+    "layout_exact": 12,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 12
+   },
+   "branch_class": {
+    "branch_form": 2,
+    "target_wrong": 2,
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:y:param:x*y:x+1-y": {
+   "n": 16,
+   "counts": {
+    "value_correct": 12,
+    "exact": 8,
+    "runs": 16,
+    "well_formed": 8,
+    "value_and_layout": 12
+   },
+   "value_correct": 0.75,
+   "exact": 0.5,
+   "runs": 1.0,
+   "well_formed": 0.5,
+   "value_and_layout": 0.75,
+   "size_ok": 0.5,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.75,
+   "value_no_call": 0.0,
+   "branches_ok": 0.875,
+   "flow_ok": 0.625,
+   "value_and_flow": 0.625,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 16,
+    "blocks_ok": 16,
+    "layout_exact": 16,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 16
+   },
+   "branch_class": {
+    "branch_form": 2,
+    "target_wrong": 4,
+    "ok": 10
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:y:param:x+y*2:x*y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 8,
+    "exact": 2,
+    "runs": 10,
+    "well_formed": 2,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.8,
+   "exact": 0.2,
+   "runs": 1.0,
+   "well_formed": 0.2,
+   "value_and_layout": 0.8,
+   "size_ok": 0.2,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:y:param:x+y*2:x+1-y": {
+   "n": 8,
+   "counts": {
+    "value_correct": 4,
+    "exact": 2,
+    "runs": 8,
+    "well_formed": 2,
+    "value_and_layout": 4
+   },
+   "value_correct": 0.5,
+   "exact": 0.25,
+   "runs": 1.0,
+   "well_formed": 0.25,
+   "value_and_layout": 0.5,
+   "size_ok": 0.25,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.5,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.5,
+   "value_and_flow": 0.5,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 8,
+    "blocks_ok": 8,
+    "layout_exact": 8,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 4,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 8
+   },
+   "branch_class": {
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:y:param:x+y:(x+y)*2": {
+   "n": 16,
+   "counts": {
+    "value_correct": 12,
+    "exact": 8,
+    "runs": 16,
+    "well_formed": 8,
+    "value_and_layout": 12
+   },
+   "value_correct": 0.75,
+   "exact": 0.5,
+   "runs": 1.0,
+   "well_formed": 0.5,
+   "value_and_layout": 0.75,
+   "size_ok": 0.5,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.75,
+   "value_no_call": 0.0,
+   "branches_ok": 0.875,
+   "flow_ok": 0.75,
+   "value_and_flow": 0.75,
+   "structure_counts": {
+    "size_ok": 8,
+    "structure_ok": 16,
+    "blocks_ok": 16,
+    "layout_exact": 16,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 12,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 16
+   },
+   "branch_class": {
+    "branch_form": 2,
+    "target_wrong": 2,
+    "ok": 12
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "if:>=:y:param:x+y:x+1-y": {
+   "n": 10,
+   "counts": {
+    "value_correct": 8,
+    "exact": 2,
+    "runs": 10,
+    "well_formed": 2,
+    "value_and_layout": 8
+   },
+   "value_correct": 0.8,
+   "exact": 0.2,
+   "runs": 1.0,
+   "well_formed": 0.2,
+   "value_and_layout": 0.8,
+   "size_ok": 0.2,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.8,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.8,
+   "value_and_flow": 0.8,
+   "structure_counts": {
+    "size_ok": 2,
+    "structure_ok": 10,
+    "blocks_ok": 10,
+    "layout_exact": 10,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 8,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 10
+   },
+   "branch_class": {
+    "target_wrong": 2,
+    "ok": 8
+   },
+   "timeout": 0,
+   "no_halt": 0
+  }
+ },
+ "by_value_sign": {
+  "negative": {
+   "n": 123,
+   "counts": {
+    "value_correct": 117,
+    "exact": 103,
+    "runs": 123,
+    "well_formed": 108,
+    "value_and_layout": 117
+   },
+   "value_correct": 0.9512195121951219,
+   "exact": 0.8373983739837398,
+   "runs": 1.0,
+   "well_formed": 0.8780487804878049,
+   "value_and_layout": 0.9512195121951219,
+   "size_ok": 0.8780487804878049,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9512195121951219,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 0.9349593495934959,
+   "value_and_flow": 0.9349593495934959,
+   "structure_counts": {
+    "size_ok": 108,
+    "structure_ok": 123,
+    "blocks_ok": 123,
+    "layout_exact": 123,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 117,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 123
+   },
+   "branch_class": {
+    "target_wrong": 3,
+    "ok": 120
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "positive": {
+   "n": 1145,
+   "counts": {
+    "value_correct": 1049,
+    "exact": 853,
+    "runs": 1145,
+    "well_formed": 938,
+    "value_and_layout": 1049
+   },
+   "value_correct": 0.9161572052401746,
+   "exact": 0.7449781659388647,
+   "runs": 1.0,
+   "well_formed": 0.8192139737991266,
+   "value_and_layout": 0.9161572052401746,
+   "size_ok": 0.8192139737991266,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 0.9161572052401746,
+   "value_no_call": 0.0,
+   "branches_ok": 0.9930131004366812,
+   "flow_ok": 0.868122270742358,
+   "value_and_flow": 0.862882096069869,
+   "structure_counts": {
+    "size_ok": 938,
+    "structure_ok": 1145,
+    "blocks_ok": 1145,
+    "layout_exact": 1145,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 1049,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 1145
+   },
+   "branch_class": {
+    "branch_form": 8,
+    "target_wrong": 73,
+    "ok": 1064
+   },
+   "timeout": 0,
+   "no_halt": 0
+  },
+  "zero": {
+   "n": 32,
+   "counts": {
+    "value_correct": 32,
+    "exact": 32,
+    "runs": 32,
+    "well_formed": 32,
+    "value_and_layout": 32
+   },
+   "value_correct": 1.0,
+   "exact": 1.0,
+   "runs": 1.0,
+   "well_formed": 1.0,
+   "value_and_layout": 1.0,
+   "size_ok": 1.0,
+   "structure_ok": 1.0,
+   "blocks_ok": 1.0,
+   "layout_exact": 1.0,
+   "collapsed_to_trained": 0.0,
+   "value_and_structure": 1.0,
+   "value_no_call": 0.0,
+   "branches_ok": 1.0,
+   "flow_ok": 1.0,
+   "value_and_flow": 1.0,
+   "structure_counts": {
+    "size_ok": 32,
+    "structure_ok": 32,
+    "blocks_ok": 32,
+    "layout_exact": 32,
+    "collapsed_to_trained": 0,
+    "value_and_structure": 32,
+    "value_no_call": 0
+   },
+   "collapsed_to_trained_names": {},
+   "call_class": {
+    "ok": 32
+   },
+   "branch_class": {
+    "ok": 32
+   },
+   "timeout": 0,
+   "no_halt": 0
+  }
+ },
+ "size_ok": 0.8292307692307692,
+ "structure_ok": 1.0,
+ "blocks_ok": 1.0,
+ "layout_exact": 1.0,
+ "collapsed_to_trained": 0.0,
+ "value_and_structure": 0.9215384615384615,
+ "value_no_call": 0.0,
+ "structure_counts": {
+  "size_ok": 1078,
+  "structure_ok": 1300,
+  "blocks_ok": 1300,
+  "layout_exact": 1300,
+  "collapsed_to_trained": 0,
+  "value_and_structure": 1198,
+  "value_no_call": 0
+ },
+ "collapsed_to_trained_names": {},
+ "call_class": {
+  "ok": 1300
+ },
+ "branches_ok": 0.9938461538461538,
+ "flow_ok": 0.8776923076923077,
+ "value_and_flow": 0.8730769230769231,
+ "branch_class": {
+  "branch_form": 8,
+  "target_wrong": 76,
+  "ok": 1216
+ },
+ "timeout": 0,
+ "no_halt": 0,
+ "pairs": {
+  "n": 650,
+  "both_right": 0.9215384615384615,
+  "exactly_one_right": 0.0,
+  "counts": {
+   "both_right": 599,
+   "exactly_one_right": 0,
+   "both_wrong": 51,
+   "both_right_value_and_flow": 565
+  },
+  "both_right_value_and_flow": 0.8692307692307693
+ },
+ "natural_twins": {
+  "n": 300,
+  "both_right": 0.9066666666666666,
+  "by_wording": {
+   "formal": 0.9066666666666666,
+   "natural": 1.0
+  },
+  "counts": {
+   "both_right": 272,
+   "not_both_right": 28,
+   "both_right_value_and_flow": 217
+  },
+  "both_right_value_and_flow": 0.7233333333333334,
+  "by_wording_value_and_flow": {
+   "formal": 0.9,
+   "natural": 0.8033333333333333
+  }
+ },
+ "first_wrong_digit": {
+  "n": 31,
+  "length_differs": 0,
+  "code_identical": 0,
+  "histogram": {
+   "58": 2,
+   "67": 12,
+   "75": 4,
+   "77": 2,
+   "90": 6,
+   "96": 4,
+   "100": 1
+  }
+ },
+ "gen_ms": {
+  "n": 1300,
+  "mean": 24063.384876923075,
+  "median": 23655.91
+ },
+ "n_missing": 0,
+ "n_extra_pred_ids": 0,
+ "extra_pred_ids": [],
+ "n_duplicate_pred_rows": 0,
+ "n_invalid_pred_rows": 0,
+ "scoring": {
+  "wall_s": 0.6217793489340693,
+  "examples_per_s": 2090.773844819099,
+  "workers": 20,
+  "timeout_s": 2.0,
+  "n_executed": 1300,
+  "n_distinct_executed": 1080
+ }
+}
