@@ -1,5 +1,4 @@
-# Kai: from English straight to machine code
-
+# Kai: prompt to program
 Kai teaches a language model to answer a request in English with a complete, runnable program:
 a minimal RISC-V ELF file, written out directly as hexadecimal. No source code, no compiler,
 no assembler stands between the request and the binary.
