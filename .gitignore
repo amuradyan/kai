@@ -50,3 +50,5 @@ results/**/preds_*.jsonl
 # Rendered copies of notes: the markdown is the source
 notes/*.html
 notes/*.pdf
+# The latest model's answers are kept, so the README table can be recomputed without a GPU.
+!results/qwen3-8b-full-ctrlpilot-32k-s1/preds_*.jsonl
